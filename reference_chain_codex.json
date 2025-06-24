@@ -1,0 +1,113 @@
+{
+  "meta": {
+    "title": "Reference Chain Codex",
+    "description": "A self-defining chain of knowledge for recursive harmonics, linguistic foundations, and universal standards.",
+    "version": "1.0",
+    "created_at": "2025-06-21T07:02:33Z",
+    "schema": "https://solveforce.com/reference_chain.schema.json"
+  },
+  "definitions": {
+    "reference": {
+      "etymology": "Latin 'referre' \u2013 to carry back.",
+      "meaning": "A pointer to a source of information that contributes context, validation, or knowledge.",
+      "connected_terms": [
+        "citation",
+        "hyperlink",
+        "trace",
+        "provenance"
+      ]
+    },
+    "chain": {
+      "etymology": "Latin 'catena' \u2013 series, connected links.",
+      "meaning": "A structured sequence of connected elements, reinforcing integrity and order.",
+      "related_forms": [
+        "blockchain",
+        "supply chain",
+        "neural chain"
+      ]
+    },
+    "json": {
+      "etymology": "JavaScript Object Notation",
+      "meaning": "A lightweight format for storing and transporting data using key-value pairs.",
+      "file_extension": ".json",
+      "internet_mime_type": "application/json"
+    },
+    "underscore": {
+      "symbol": "_",
+      "usage": "Separator in filenames, variable names, implying continuity or connection without space.",
+      "type": "glyph",
+      "related_to": [
+        "snake_case",
+        "delimiter"
+      ]
+    },
+    "dot": {
+      "symbol": ".",
+      "usage": "Separator in filenames and decimals; marks file extensions and floating point values.",
+      "type": "glyph",
+      "related_to": [
+        "file systems",
+        "decimal notation"
+      ]
+    }
+  },
+  "referential_links": {
+    "binary_codex": {
+      "title": "Binary Structure and Element Codex",
+      "file": "binary_codex_definition_full.bin",
+      "hash": "e0b03481acd20b244b490b913c38f2fb5614e10efa975acea347ce03008b4538",
+      "topics": [
+        "binary",
+        "bit",
+        "byte",
+        "file signature",
+        "data storage"
+      ]
+    },
+    "compression_codex": {
+      "title": "Compression Algorithms and Schema Codex",
+      "file": "compression_codex_full.bin",
+      "hash": "689941eb8dab03b9e855e56300c0ac42530314efdebc87b0c0e91d3de0356e8f",
+      "topics": [
+        "lossless",
+        "lossy",
+        "zlib",
+        "huffman coding",
+        "data optimization"
+      ]
+    },
+    "esg_codex": {
+      "title": "ESG Compliance and Behavioral Alignment Codex",
+      "file": "codecs_codex_esg_compliance_reference_full.bin",
+      "hash": "36fca65a6891340bf9c1c4862bb2f56fefc79efa3e538026d24d5a9f80b90803",
+      "topics": [
+        "governance",
+        "resonance ethics",
+        "social audit",
+        "sustainability"
+      ]
+    }
+  },
+  "semantic_architecture": {
+    "root_to_leaf": [
+      "grapheme",
+      "morpheme",
+      "phoneme",
+      "lexeme",
+      "syntax",
+      "semantics",
+      "pragmatics"
+    ],
+    "linguistic_units": {
+      "grapheme": "The smallest functional unit of a writing system.",
+      "phoneme": "The smallest unit of sound that differentiates meaning.",
+      "morpheme": "The smallest grammatical unit in a language.",
+      "lexeme": "A basic lexical unit of meaning, e.g., run, ran, running."
+    },
+    "axioms": [
+      "All meaning is recursively grounded in defined references.",
+      "A reference chain must include definitions of the parts that form the whole.",
+      "Semantics must be rooted in etymology, usage, and harmonic coherence."
+    ]
+  }
+}
