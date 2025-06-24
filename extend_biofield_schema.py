@@ -34,7 +34,7 @@ biofield_extension = {
                 "quantum coherence tagging",
                 "immune-compatible signaling channels"
             ],
-            "cross-domain_utilities": [
+            "cross-domain utilities": [
                 "medical diagnostics",
                 "waste-to-energy myco-conversion nodes",
                 "biosensor-aligned resonance feedback loops"
