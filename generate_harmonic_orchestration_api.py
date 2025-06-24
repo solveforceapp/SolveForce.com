@@ -86,7 +86,7 @@ openapi_spec = {
 }
 
 if __name__ == "__main__":
-    output_path = "harmonic_orchestration_api.json"
-    with open(output_path, "w") as f:
+    openapi_path = "/mnt/data/harmonic_orchestration_api.json"
+    with open(openapi_path, "w") as f:
         json.dump(openapi_spec, f, indent=4)
-    print(output_path)
+    print(openapi_path)
