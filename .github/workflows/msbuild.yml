@@ -1,0 +1,21 @@
+name: MSBuild
+on:
+  push:
+    branches: [ "main" ]
+  pull_request:
+    branches: [ "main" ]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    env:
+      SOLUTION_FILE_PATH: coin.sln
+      BUILD_CONFIGURATION: Release
+    steps:
+    - uses: actions/checkout@v4
+    - name: Setup MSBuild
+      uses: microsoft/setup-msbuild@v1.3.1
+    - name: Restore NuGet packages
+      run: msbuild ${{ env.SOLUTION_FILE_PATH }} /t:Restore
+    - name: Build
+      run: msbuild ${{ env.SOLUTION_FILE_PATH }} /p:Configuration=${{ env.BUILD_CONFIGURATION }}
