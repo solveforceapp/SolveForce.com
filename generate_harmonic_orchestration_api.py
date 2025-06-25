@@ -28,26 +28,13 @@ openapi_spec = {
                                     "domain": {
                                         "type": "string",
                                         "enum": ["tectonic", "oceanic", "stellar", "biofield"],
-                                        "description": "Select the domain to orchestrate."
-                                    },
-                                    "frequency": {
-                                        "type": "number",
-                                        "description": "Target frequency in Hz to tune and broadcast."
-                                    },
-                                    "intensity": {
-                                        "type": "number",
-                                        "description": "Signal strength or amplitude level."
+
                                     },
                                     "coordinates": {
                                         "type": "object",
                                         "properties": {
                                             "lat": {"type": "number"},
-                                            "lon": {"type": "number"}
-                                        },
-                                        "required": ["lat", "lon"]
-                                    }
-                                },
-                                "required": ["domain", "frequency", "coordinates"]
+
                             }
                         }
                     }
@@ -66,20 +53,19 @@ openapi_spec = {
                         "name": "lat",
                         "in": "query",
                         "required": True,
-                        "schema": {"type": "number"}
+
                     },
                     {
                         "name": "lon",
                         "in": "query",
                         "required": True,
-                        "schema": {"type": "number"}
-                    }
+
                 ],
                 "responses": {
                     "200": {
                         "description": "Current harmonic resonance state retrieved."
                     }
-                }
+
             }
         },
     },
