@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Domain Portfolio Codex</title>
+    <meta name="description" content="Sample domain portfolio page" />
+    <meta name="robots" content="noindex" />
+    <link rel="dns-prefetch" href="//cdn.trackjs.com" />
+    <link rel="dns-prefetch" href="//usage.trackjs.com" />
+    <link rel="dns-prefetch" href="//tags.tiqcdn.com" />
+    <link rel="dns-prefetch" href="//s2.go-mpulse.net" />
+    <link rel="dns-prefetch" href="//lpcdn.lpsnmedia.net" />
+    <link rel="dns-prefetch" href="//accdn.lpsnmedia.net" />
+  </head>
+  <body class="ux-app gasket-app">
+    <header>
+      <h1>Domain Portfolio</h1>
+    </header>
+    <main>
+      <input id="search" type="text" placeholder="Filter domains" />
+      <table id="portfolio" border="1" cellspacing="0" cellpadding="6">
+        <thead>
+          <tr>
+            <th>Domain Name</th>
+            <th>Expiration</th>
+            <th>Auto-Renew</th>
+            <th>Privacy</th>
+            <th>Lock</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>example.com</td>
+            <td>2025-01-01</td>
+            <td>On</td>
+            <td>Full</td>
+            <td>Locked</td>
+          </tr>
+          <tr>
+            <td>example.net</td>
+            <td>2026-06-30</td>
+            <td>Off</td>
+            <td>Limited</td>
+            <td>Unlocked</td>
+          </tr>
+        </tbody>
+      </table>
+      <script>
+        const searchInput = document.getElementById('search');
+        const rows = document.querySelectorAll('#portfolio tbody tr');
+        searchInput.addEventListener('input', () => {
+          const term = searchInput.value.toLowerCase();
+          rows.forEach(row => {
+            const text = row.firstElementChild.textContent.toLowerCase();
+            row.style.display = text.includes(term) ? '' : 'none';
+          });
+        });
+      </script>
+    </main>
+  </body>
+</html>
