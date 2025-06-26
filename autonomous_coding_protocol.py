@@ -3,6 +3,9 @@
 This module provides simple utilities for transcoding language strings to a
 canonical form. It can be extended to incorporate additional scripts or
 language corrections so that communication remains coherent across systems.
+
+The word "autonomous" comes from the Greek *autonomos* (self-law),
+emphasizing self-governance and consistent operation.
 """
 
 LANGUAGE_MAPPING = {
