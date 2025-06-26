@@ -1,0 +1,8 @@
+{
+    "harmonic_voltage_critical_power_quality": {
+        "metadata": {
+            "description": "Base schema for harmonic voltage critical power quality metrics"
+        },
+        "data": []
+    }
+}
