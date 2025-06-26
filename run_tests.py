@@ -6,7 +6,8 @@ import sys
 
 
 def main() -> None:
-    result = subprocess.run(["pytest", "-q"], check=False)
+    """Execute the test suite using the active Python interpreter."""
+    result = subprocess.run([sys.executable, "-m", "pytest", "-q"], check=False)
     if result.returncode != 0:
         sys.exit("Tests failed. Please fix the failing tests before proceeding.")
     print("All tests passed.")
