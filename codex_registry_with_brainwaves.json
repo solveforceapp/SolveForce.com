@@ -1,0 +1,40 @@
+{
+    "codex_registration": {
+        "module": "National Critical Infrastructure Harmonic Governance",
+        "filename": "harmonic_voltage_with_critical_infra.json",
+        "codex_id": "CIF-HG-20250620-001",
+        "registered_on": "2025-06-26T11:09:37.491469Z",
+        "author": "SolveForce Systems",
+        "version": "1.0.0",
+        "description": "Merged schema unifying harmonic voltage standards with critical infrastructure protection and resonance governance for edge and national systems integration.",
+        "tags": [
+            "harmonics",
+            "voltage",
+            "critical infrastructure",
+            "resonance",
+            "AI harmonics",
+            "resilient grid",
+            "SolveForce Codex",
+            "national security",
+            "neural edge",
+            "quantum synchronization"
+        ]
+    },
+    "additional_registrations": [
+        {
+            "module": "Biofield Brainwave Codex",
+            "filename": "biofield_brainwaves.codex.json",
+            "codex_id": "BBWF-20250626-001",
+            "registered_on": "2025-06-26T11:55:40.735301Z",
+            "author": "SolveForce Systems",
+            "version": "1.0.0",
+            "description": "Mapping brainwave frequencies to biological and symbolic states.",
+            "tags": [
+                "biofield",
+                "brainwaves",
+                "frequency mapping",
+                "LCNH"
+            ]
+        }
+    ]
+}
