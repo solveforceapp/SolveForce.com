@@ -3,12 +3,17 @@ from __future__ import annotations
 import pytest
 
 
+def pytest_collect_file(parent, file_path):
+    if file_path.suffix == ".yaml" and file_path.name.startswith("test"):
         return YamlFile.from_parent(parent, path=file_path)
 
 
 class YamlFile(pytest.File):
     def collect(self):
-
+        # Import our minimal YAML parser (yaml.py). If PyYAML is installed it
+        # will be used transparently, otherwise the local module provides
+        # ``safe_load`` for the small subset we need.
+        import yaml
 
         raw = yaml.safe_load(self.path.open(encoding="utf-8"))
         if isinstance(raw, dict):
