@@ -4,9 +4,11 @@ It interprets directives, verifies them against system axioms, and resolves
 known errors (like missing dependencies or conflicts) before execution.
 """
 
+import json
 import time
 # import subprocess  # For real installs; not used in simulation
 import sys
+from autonomous_coding_protocol import transcode_list
 
 # --- Codeglyph Lexicon & Core Principles ---
 SYSTEM_AXIOMS = {
@@ -23,7 +25,22 @@ class LogosCore:
         self.log = []
         # Start with some known dependencies
         self.installed_dependencies = {"pytest", "requests"}
+        self.cross_ref_index = self.load_cross_reference_index()
+        self.valid_refs = {t["id"] for t in self.cross_ref_index}
+        self.alias_map = {
+            t["title"].lower().replace(" ", "_"): t["id"] for t in self.cross_ref_index
+        }
+        self.reference_aliases = {}
         self.log_event("LOGOS Core Initialized. State: OPERATIONAL.")
+
+    def load_cross_reference_index(self) -> list:
+        """Load codex synchronization topics for cross referencing."""
+        try:
+            with open("codex_synchronization_index.json", "r", encoding="utf-8") as f:
+                data = json.load(f)
+            return data.get("synchronization_topics", [])
+        except FileNotFoundError:
+            return []
 
     def log_event(self, message: str) -> None:
         """Log an event with a UTC timestamp."""
@@ -69,11 +86,18 @@ class LogosCore:
 
     def interpret(self, directive: dict) -> dict:
         """Deconstruct the directive into a structured task."""
+        references = []
+        for ref in directive.get("references", []):
+            key = ref.lower().replace(" ", "_")
+            references.append(self.alias_map.get(key, ref))
+        languages = transcode_list(directive.get("languages", []))
         return {
             "name": directive.get("name", "Unnamed Task"),
             "action": directive.get("action", "No action specified"),
             "dependencies": directive.get("dependencies", []),
             "conflicts": directive.get("conflicts", []),
+            "references": references,
+            "languages": languages,
         }
 
     def verify(self, task: dict) -> bool:
@@ -81,6 +105,11 @@ class LogosCore:
         for dep in task["dependencies"]:
             if dep not in self.installed_dependencies:
                 raise ModuleNotFoundError(f"Missing dependency: '{dep}' is not installed.")
+
+        for ref in task.get("references", []):
+            canonical = self.reference_aliases.get(ref, ref)
+            if canonical not in self.valid_refs:
+                raise ReferenceError(f"Unknown cross reference: '{ref}'")
 
         if "data_conflict" in task["conflicts"]:
             raise ValueError("Principle Conflict Detected: Incoherent data structures.")
@@ -102,6 +131,17 @@ class LogosCore:
                 self.log_event(f"FAILURE: Could not install '{missing}'. Error: {install_error}")
                 return False
 
+        if isinstance(error, ReferenceError):
+            missing = str(error).split("'")[1]
+            key = missing.lower().replace(" ", "_")
+            if key in self.alias_map:
+                canonical = self.alias_map[key]
+                self.reference_aliases[missing] = canonical
+                self.log_event(f"SUCCESS: Resolved reference '{missing}' to '{canonical}'.")
+                return True
+            self.log_event(f"FAILURE: Unknown reference '{missing}'.")
+            return False
+
         if isinstance(error, ValueError) and "Principle Conflict" in str(error):
             self.log_event("[RECONCILING] Initiating Principle Reconciliation protocol.")
             self.log_event("Applying axiomatic truth to harmonize conflicting data structures.")
@@ -117,6 +157,12 @@ class LogosCore:
         self.log_event("=" * 40)
         self.log_event(f"RESTATEMENT: Executing verified task '{task['name']}'.")
         self.log_event(f"FUNCTION: {task['action']}")
+        if task.get("references"):
+            refs = ", ".join(task["references"])
+            self.log_event(f"REFERENCES: {refs}")
+        if task.get("languages"):
+            langs = ", ".join(task["languages"])
+            self.log_event(f"LANGUAGES: {langs}")
         self.log_event("Execution complete. System state coherent.")
         self.log_event("=" * 40)
 
