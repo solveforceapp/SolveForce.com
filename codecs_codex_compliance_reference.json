@@ -1,0 +1,81 @@
+{
+    "CODECS_REFERENCE": {
+        "description": "Glossary of CODECs used in SolveForce network",
+        "entries": [],
+        "compliance_references": {
+            "governing_bodies": [
+                {
+                    "organization": "ISO",
+                    "standard": "ISO/IEC 11172-3 (MPEG-1 Audio Layer 3)",
+                    "description": "Standard for MP3 audio compression"
+                },
+                {
+                    "organization": "ITU-T",
+                    "standard": "H.264 / H.265",
+                    "description": "Video compression standards (AVC / HEVC)"
+                },
+                {
+                    "organization": "IETF",
+                    "standard": "RFC 6716 (Opus Codec)",
+                    "description": "Audio codec standardized for Internet use"
+                },
+                {
+                    "organization": "W3C",
+                    "standard": "WebCodecs API",
+                    "description": "Standardized API for codec interaction in browsers"
+                }
+            ]
+        }
+    },
+    "CODEX_REFERENCE": {
+        "description": "Glossary of CODEX concepts used in SolveForce network",
+        "entries": [],
+        "compliance_references": {
+            "governing_bodies": [
+                {
+                    "organization": "ISO",
+                    "standard": "ISO 639-1/2/3",
+                    "description": "Standard for language codes"
+                },
+                {
+                    "organization": "Unicode Consortium",
+                    "standard": "Unicode Standard v15.0",
+                    "description": "Standard for character representation and encoding"
+                },
+                {
+                    "organization": "IETF",
+                    "standard": "BCP 47 (RFC 5646)",
+                    "description": "Best current practice for language tags"
+                },
+                {
+                    "organization": "W3C",
+                    "standard": "HTML5 & RDFa",
+                    "description": "Standards for structured semantic content on the web"
+                }
+            ]
+        }
+    },
+    "RELATIONAL_NETWORK": {
+        "description": "Mapping of relationships between CODECs and CODEX elements",
+        "links": [],
+        "compliance_references": {
+            "governing_frameworks": [
+                {
+                    "organization": "ISO/IEC JTC 1",
+                    "scope": "International standards for information technology",
+                    "notes": "Governs the interoperability between compression algorithms and semantic web integration"
+                },
+                {
+                    "organization": "IEEE",
+                    "scope": "Standardization for signal processing and neural communications",
+                    "notes": "Used in integration of CODEC and CODEX into neural network and sensory feedback protocols"
+                },
+                {
+                    "organization": "NIST",
+                    "scope": "Cybersecurity frameworks and cryptographic standards",
+                    "notes": "Applies to lexical encryption in CODEX and secure transmission in CODECS"
+                }
+            ]
+        }
+    }
+}
