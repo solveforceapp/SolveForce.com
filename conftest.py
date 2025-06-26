@@ -11,7 +11,14 @@ class YamlFile(pytest.File):
 
 
         raw = yaml.safe_load(self.path.open(encoding="utf-8"))
-        for name, spec in sorted(raw.items()):
+        if isinstance(raw, dict):
+            items = raw.items()
+        else:
+            items = []
+            for idx, entry in enumerate(raw):
+                if isinstance(entry, dict):
+                    items.append((entry.get("name", str(idx)), entry))
+        for name, spec in sorted(items):
             yield YamlItem.from_parent(self, name=name, spec=spec)
 
 
