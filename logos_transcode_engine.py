@@ -1,10 +1,9 @@
 """LOGOS Transdimensional Transcoding Engine.
 
-This module provides a basic transcoding engine that converts text into
-frequency representations. It exposes a ``LogosEngine`` class with
-utility methods for graphemic hashing and harmonic synthesis.
+
 """
 
+import argparse
 import hashlib
 import time
 from typing import Dict, List
@@ -39,7 +38,8 @@ class LogosEngine:
         for ch in text.lower():
             if ch in GRAPHEME_MAP:
                 output.append(GRAPHEME_MAP[ch])
-
+            else:
+                self.log_event(f"Skipped unsupported char: {ch}")
         return "".join(output)
 
     def harmonic_signature(self, text: str) -> str:
@@ -71,12 +71,12 @@ class LogosEngine:
         return output
 
 
-if __name__ == "__main__":
-    engine = LogosEngine()
-    sample_directive = "transcode example"
-    result = engine.run_synthesis(sample_directive)
+
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
     print(result)
     print("=" * 60)
 
+
+if __name__ == "__main__":
+    main()
