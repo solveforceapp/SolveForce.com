@@ -28,18 +28,24 @@ openapi_spec = {
                                     "domain": {
                                         "type": "string",
                                         "enum": ["tectonic", "oceanic", "stellar", "biofield"],
-
                                     },
                                     "coordinates": {
                                         "type": "object",
                                         "properties": {
                                             "lat": {"type": "number"},
-
+                                            "lon": {"type": "number"},
+                                        },
+                                        "required": ["lat", "lon"],
+                                    },
+                                },
+                                "required": ["domain", "coordinates"],
                             }
                         }
                     }
                 },
-                "responses": {"200": {"description": "Signal orchestration initiated successfully."}}
+                "responses": {
+                    "200": {"description": "Signal orchestration initiated successfully."}
+                },
             }
         },
         "/query/resonance-state": {
@@ -53,19 +59,18 @@ openapi_spec = {
                         "name": "lat",
                         "in": "query",
                         "required": True,
-
+                        "schema": {"type": "number"},
                     },
                     {
                         "name": "lon",
                         "in": "query",
                         "required": True,
-
+                        "schema": {"type": "number"},
+                    },
                 ],
                 "responses": {
-                    "200": {
-                        "description": "Current harmonic resonance state retrieved."
-                    }
-
+                    "200": {"description": "Current harmonic resonance state retrieved."}
+                },
             }
         },
     },
