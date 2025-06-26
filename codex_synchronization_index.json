@@ -50,6 +50,36 @@
                 "intelligence_sync": "AICU-Aware Distributed Fabric",
                 "splicing_mechanism": "Recursive Linguistic Convergence"
             }
+        },
+        {
+            "id": "language_codecs",
+            "title": "Language Codecs",
+            "codex_hash": "88a7a5290914fb0846e9edab119d01461ef74fd112e5a511b2a1897f2e7f3703",
+            "file": "language_codecs.json",
+            "keywords": [
+                "Encoding",
+                "Decoding",
+                "Multimodal Communication",
+                "HLTP",
+                "REAF"
+            ],
+            "interoperability": {
+                "supported_languages": [
+                    "Python",
+                    "JavaScript",
+                    "Go"
+                ],
+                "bridging_frameworks": [
+                    "Codoglyph Translator",
+                    "LCNH Syntax Engine"
+                ]
+            },
+            "resonance_alignment": {
+                "frequency": "7.83Hz",
+                "semantic_layer": "Encoding Grammars",
+                "intelligence_sync": "AICU-Aware Distributed Fabric",
+                "splicing_mechanism": "Recursive Linguistic Convergence"
+            }
         }
     ]
 }
