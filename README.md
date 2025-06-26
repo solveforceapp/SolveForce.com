@@ -9,6 +9,7 @@ Install the Python dependencies and run the test suite:
 ```bash
 pip install -r requirements.txt
 pytest -q
+./run_tests.py  # optional helper script
 ```
 
 The `requirements.txt` file includes `PyYAML`, which provides the `yaml` module required by the tests.
