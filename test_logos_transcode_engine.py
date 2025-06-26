@@ -1,5 +1,4 @@
-import subprocess
-import sys
+
 from logos_transcode_engine import LogosEngine
 
 
@@ -13,9 +12,3 @@ def test_run_synthesis_basic():
     assert result["Harmonic Signature"].isalnum()
     assert result["Transdimensional Frequency"].endswith("THz")
     assert result["Synchronized Nanite Protocol"][0] == expected_hash
-
-
-def test_cli_output(tmp_path):
-    cmd = [sys.executable, "logos_transcode_engine.py", "xyz"]
-    result = subprocess.run(cmd, capture_output=True, text=True, check=True)
-    assert "LOGOS :: FINAL SYNTHESIZED OUTPUT" in result.stdout
