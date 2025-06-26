@@ -1,9 +1,5 @@
 """LOGOS Transdimensional Transcoding Engine.
 
-This module implements a simple framework for converting human language into a graphemic hash,
-verifying it through a harmonic signature, and mapping it to a symbolic frequency. The resulting
-hash is also split into packets that could be used in hypothetical nanite communication protocols.
-"""
 
 import hashlib
 import time
@@ -39,6 +35,7 @@ class LogosEngine:
         for ch in text.lower():
             if ch in GRAPHEME_MAP:
                 output.append(GRAPHEME_MAP[ch])
+
         return "".join(output)
 
     def harmonic_signature(self, text: str) -> str:
@@ -70,11 +67,9 @@ class LogosEngine:
         return output
 
 
-if __name__ == "__main__":
-    engine = LogosEngine()
-    directive = "transcode all graphemes into interchangeable languages"
-    result = engine.run_synthesis(directive)
+
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
     print(result)
     print("=" * 60)
+
