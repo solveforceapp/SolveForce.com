@@ -1,4 +1,7 @@
-# Dependabot configuration. For options see:
+
+# Cache step for workflows
+- name: Cache
+  uses: actions/cache@v4.2.3
 # https://docs.github.com/code-security/dependabot/dependabot-version-updates/
 # configuration-options-for-the-dependabot.yml-file
 version: 2
