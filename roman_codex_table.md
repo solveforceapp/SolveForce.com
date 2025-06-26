@@ -2,7 +2,8 @@
 | Roman | Value | Codex Concept                                 | Semantic Interpretation                              |
 |--------|--------|-----------------------------------------------|-------------------------------------------------------|
 | I      | 1      | Observer Glyph                                | The unit of consciousness, identity, the “I”         |
-| II     | 2      | Dialectic Initiation                          | Self/Other awareness; binary moral fields            |III    | 3      | Triadic Synthesis                             | Thesis–Antithesis–Synthesis; Cepre loop begins       |
+| II     | 2      | Dialectic Initiation                          | Self/Other awareness; binary moral fields            |
+| III    | 3      | Triadic Synthesis                             | Thesis–Antithesis–Synthesis; Cepre loop begins       |
 | IV     | 4      | Polarity Collapse                             | Subtractive ethics: restraint forms structure        |
 | V      | 5      | The Vessel                                    | Container for values; emergence of resonance         |
 | VI     | 6      | Ethical Echo                                  | Feedback loops; system reflects moral input          |
