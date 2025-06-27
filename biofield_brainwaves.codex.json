@@ -1,0 +1,77 @@
+[
+    {
+        "wave_id": "delta_001",
+        "name": "Delta Waves",
+        "frequency_range_hz": "0.1\u20134",
+        "biological_state": "Deep sleep, unconscious regeneration",
+        "emotional_association": "Healing, restoration, cellular repair",
+        "symbolic_mapping": [
+            "\ud83c\udf11",
+            "\ud83c\udf04"
+        ],
+        "codex_tag": "Foundational rest",
+        "chakra_alignment": "Root",
+        "codoglyphic_note": "Earth resonance, Schumann base",
+        "created": "2025-06-26T11:55:28.600014Z"
+    },
+    {
+        "wave_id": "theta_002",
+        "name": "Theta Waves",
+        "frequency_range_hz": "4\u20138",
+        "biological_state": "Dreaming, meditation, creative visualization",
+        "emotional_association": "Intuition, deep emotion, subconscious access",
+        "symbolic_mapping": [
+            "\ud83c\udf0a",
+            "\ud83d\udd01"
+        ],
+        "codex_tag": "Subconscious gateway",
+        "chakra_alignment": "Sacral",
+        "codoglyphic_note": "Fluid ideation, spiritual entry",
+        "created": "2025-06-26T11:55:28.600014Z"
+    },
+    {
+        "wave_id": "alpha_003",
+        "name": "Alpha Waves",
+        "frequency_range_hz": "8\u201312",
+        "biological_state": "Relaxed alertness, pre-sleep/wake bridge",
+        "emotional_association": "Calmness, integration, balance",
+        "symbolic_mapping": [
+            "\u2601\ufe0f",
+            "\u2696\ufe0f"
+        ],
+        "codex_tag": "Liminal coherence",
+        "chakra_alignment": "Solar Plexus",
+        "codoglyphic_note": "Mind-body integration",
+        "created": "2025-06-26T11:55:28.600014Z"
+    },
+    {
+        "wave_id": "beta_004",
+        "name": "Beta Waves",
+        "frequency_range_hz": "12\u201330",
+        "biological_state": "Focused awareness, analytical thinking",
+        "emotional_association": "Stress, active engagement, planning",
+        "symbolic_mapping": [
+            "\ud83d\udd0d",
+            "\ud83e\udde0"
+        ],
+        "codex_tag": "Cognitive attention",
+        "chakra_alignment": "Heart/Throat",
+        "codoglyphic_note": "Critical cognition, linguistic activation",
+        "created": "2025-06-26T11:55:28.600014Z"
+    },
+    {
+        "wave_id": "gamma_005",
+        "name": "Gamma Waves",
+        "frequency_range_hz": "30\u2013100+",
+        "biological_state": "Heightened perception, peak cognition",
+        "emotional_association": "Unity, insight, transcendence",
+        "symbolic_mapping": [
+            "\ud83c\udf1f",
+            "\ud83d\udd3a"
+        ],
+        "codex_tag": "Superconscious synthesis",
+        "chakra_alignment": "Crown",
+        "codoglyphic_note": "Multiversal bandwidth, unified signal",
+        "created": "2025-06-26T11:55:28.600014Z"
+    }
+]
