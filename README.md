@@ -13,4 +13,11 @@ pytest -q
 
 The `requirements.txt` file includes `PyYAML`, which provides the `yaml` module required by the tests.
 
+If `pytest` reports `ModuleNotFoundError: No module named 'yaml'`, install `PyYAML` manually and rerun the tests:
+
+```bash
+pip install pyyaml
+pytest -q
+```
+
 
