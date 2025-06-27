@@ -1,0 +1,5 @@
+<project name="SolveForce" default="echo">
+    <target name="echo">
+        <echo message="No build steps defined."/>
+    </target>
+</project>

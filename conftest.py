@@ -10,7 +10,9 @@ def pytest_collect_file(parent, file_path):
 
 class YamlFile(pytest.File):
     def collect(self):
-        # We need a yaml parser, e.g. PyYAML.
+        # Import our minimal YAML parser (yaml.py). If PyYAML is installed it
+        # will be used transparently, otherwise the local module provides
+        # ``safe_load`` for the small subset we need.
         import yaml
 
         raw = yaml.safe_load(self.path.open(encoding="utf-8"))
