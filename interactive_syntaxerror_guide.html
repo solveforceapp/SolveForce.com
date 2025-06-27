@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Guide: Resolving Python SyntaxError</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700"
+      rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400&display=swap"
+      rel="stylesheet">
+<style>
+  body { font-family: 'Inter', sans-serif; background-color: #f1f5f9; }
+  .mono { font-family: 'Roboto Mono', monospace; }
+  .code-line { transition: background-color 0.2s ease-in-out; }
+  .highlight-error { background-color: rgba(239, 68, 68, 0.15); border-left: 3px solid #ef4444; }
+  .highlight-fix { background-color: rgba(34, 197, 94, 0.15); border-left: 3px solid #22c55e; }
+</style>
+</head>
+<body class="bg-slate-100 text-slate-800">
+<div class="container mx-auto max-w-4xl py-12 px-4">
+  <header class="text-center mb-12">
+    <div class="w-16 h-16 bg-red-100 text-red-600 rounded-full
+                flex items-center justify-center mx-auto mb-4">
+      <span class="text-2xl">&#x2192;</span>
+    </div>
+    <h1 class="text-4xl md:text-5xl font-bold text-slate-900">SyntaxError Diagnosis</h1>
+    <p class="mt-4 text-lg text-slate-600">An interactive guide to fixing a
+      <span class="mono bg-slate-200 px-1 rounded">SyntaxError</span>
+      from your Python test run.
+    </p>
+  </header>
+  <section class="mb-12">
+    <div class="bg-white p-6 rounded-xl border border-slate-200">
+      <h2 class="text-3xl font-bold text-slate-900 mb-4 flex items-center">
+        <span class="mr-3">&#x27A4;</span>1. Error Report
+      </h2>
+      <div class="space-y-4 text-slate-700 leading-relaxed">
+        <p>
+          The build process failed with a <code class="mono">SyntaxError</code>.
+          This is not a test failure, but a fundamental problem with the
+          Python code itself.
+        </p>
+        <div style="background-color:#0f172a;color:#cbd5e1;padding:1em;
+                    font-size:0.875rem;border-left:4px solid #ef4444;
+                    border-radius:0.5rem;font-family:'Roboto Mono',monospace;
+                    overflow-x:auto;">
+          <p style="color:#f87171;"><strong>ERROR collecting test_simple.yaml</strong></p>
+          <p>./generate_harmonic_orchestration_api.py:63:18:
+            <span style="color:white;font-weight:bold;">
+              E999 SyntaxError: closing parenthesis ']' does not match opening
+              parenthesis '{' on line 58
+            </span>
+          </p>
+          <p style="color:#f87171;">
+            !!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="bg-white p-6 rounded-xl border border-slate-200">
+      <h2 class="text-3xl font-bold text-slate-900 mb-6 flex items-center">
+        <span class="mr-3">&#x27A4;</span>2. Diagnosis &amp; Solution
+      </h2>
+      <p class="mb-6 text-slate-600">
+        The error message indicates that in
+        <span class="mono bg-slate-200 px-1 rounded">generate_harmonic_orchestration_api.py</span>,
+        a closing square bracket appears where a closing curly brace was expected.
+      </p>
+      <div class="space-y-6">
+        <div class="border border-slate-200 rounded-xl p-6">
+          <h3 class="text-xl font-semibold text-slate-800 mb-3">Analysis of the Problem Code</h3>
+          <p class="mb-4 text-slate-700">
+            Notice how the dictionary opened on line 58 with
+            <span class="mono bg-slate-200 px-1 rounded">{</span>
+            is incorrectly closed with a square bracket on line 63.
+          </p>
+          <div style="background-color:#0f172a;color:#cbd5e1;padding:1em;
+                      font-size:0.875rem;border-radius:0.5rem;
+                      font-family:'Roboto Mono',monospace;overflow-x:auto;">
+<pre>...
+<span class="code-line" data-line="58">58  </span>    orchestration_parameters = {
+  <span style="color:#f87171;">&lt;-- Opening Brace</span>
+<span class="code-line" data-line="59">59  </span>        'target_frequency': 7.83,
+<span class="code-line" data-line="60">60  </span>        'protocol': 'Coherent Resonance',
+<span class="code-line" data-line="61">61  </span>        'units': [...]
+<span class="code-line" data-line="62">62  </span>
+<span class="code-line highlight-error" data-line="63">63  </span>    ]
+<span style="color:#f87171;font-weight:bold;">&lt;-- INCORRECT</span>
+...</pre>
+          </div>
+        </div>
+        <div class="border border-slate-200 rounded-xl p-6 bg-green-50">
+          <h3 class="text-xl font-semibold text-green-800 mb-3">The Corrected Code</h3>
+          <p class="mb-4 text-green-700">
+            Replace the closing bracket on line 63 with a closing curly brace to
+            properly terminate the dictionary.
+          </p>
+          <div style="background-color:#0f172a;color:#cbd5e1;padding:1em;
+                      font-size:0.875rem;border-radius:0.5rem;
+                      font-family:'Roboto Mono',monospace;overflow-x:auto;">
+<pre>...
+<span class="code-line" data-line="58">58  </span>    orchestration_parameters = {
+
+<span class="code-line" data-line="59">59  </span>        'target_frequency': 7.83,
+<span class="code-line" data-line="60">60  </span>        'protocol': 'Coherent Resonance',
+<span class="code-line" data-line="61">61  </span>        'units': [...]
+<span class="code-line" data-line="62">62  </span>
+<span class="code-line highlight-fix" data-line="63">63  </span>    }
+<span style="color:#4ade80;font-weight:bold;">&lt;-- CORRECT</span>
+...</pre>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+</body>
+</html>
