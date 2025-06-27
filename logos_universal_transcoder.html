@@ -3,25 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Placeholder Comments -->
-    <!-- Chosen Palette: Slate & Indigo Dark Theme -->
-<!-- Application Structure Plan: A two-panel 'Transcoder' layout. The left panel is the user's input area (the
-Conductor),
-    and the right panel is the multi-tabbed output stage (the Synthesis). This design allows for direct comparison and
-    interaction, showing how a single semantic structure can be represented in multiple 'languages' (JSON, XML, Natural
-Language, etc.). The tabs provide an intuitive way to explore these different representations. This structure directly
-    serves the goal of demonstrating 'autonomic translation' and unifying semantic fields. -->
-    <!-- Visualization & Content Choices:
-        - Input: User-provided JSON. Goal: Deconstruct and re-present.
-        - Tree View: interactive collapsible tree with JS; click nodes to expand or collapse.
-Justification: Best way to visualize hierarchical data relationships, representing the core semantic structure.
-        - Code Views (JSON/XML): Preformatted blocks with simple copy buttons.
-          Justification: Display the raw graphemic representation in various formats.
-- Natural Language View: Dynamically generated paragraphs. Interaction: None. Justification: Translates structured
-          data into human-readable prose, fulfilling the 'fuse all languages' directive.
-- Codoglyph Analysis: table listing key graphemes within our philosophical framework.
-    -->
-    <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
 
     <title>LOGOS :: Universal Transcoder</title>
 
@@ -59,6 +41,7 @@ rel="stylesheet">
         .tree-key { color: #93c5fd; } /* blue-300 */
         .tree-value { color: #a7f3d0; } /* emerald-200 */
         .tree-toggle { cursor: pointer; user-select: none; }
+
     </style>
 </head>
 <body class="w-full h-screen overflow-hidden p-4">
@@ -106,11 +89,7 @@ tab="codoglyph">Codoglyph Analysis</button>
                     <!-- Tree View -->
                     <div id="tree-content" class="tab-content active mono text-sm"></div>
                     <!-- JSON View -->
-                    <div id="json-content" class="tab-content">
-                        <pre class="w-full h-full text-sm mono whitespace-pre-wrap"></pre>
-                    </div>
-                    <!-- XML View -->
-                    <div id="xml-content" class="tab-content">
+
                         <pre class="w-full h-full text-sm mono whitespace-pre-wrap"></pre>
                     </div>
                     <!-- NLP View -->
@@ -127,28 +106,7 @@ tab="codoglyph">Codoglyph Analysis</button>
             const jsonInput = document.getElementById('json-input');
             const synthesizeBtn = document.getElementById('synthesize-btn');
             const tabs = document.getElementById('tabs');
-            const outputContainer = document.getElementById('output-container');
 
-            const treeContainer = document.getElementById('tree-content');
-            const jsonContainer = document.getElementById('json-content').querySelector('pre');
-            const xmlContainer = document.getElementById('xml-content').querySelector('pre');
-            const nlpContainer = document.getElementById('nlp-content');
-            const codoglyphContainer = document.getElementById('codoglyph-content');
-
-            const sampleJson = {
-                "system": "LOGOS",
-                "directive": "Unify Semantic Fields",
-                "components": [
-                    { "name": "Word Calculator", "function": "Recursive Verification" },
-                    { "name": "Codeglyph Lexicon", "function": "Store & Reference" }
-                ],
-                "status": {
-                    "integrity": 1.0,
-                    "isOperational": true,
-                    "metadata": null
-                }
-            };
-            jsonInput.value = JSON.stringify(sampleJson, null, 2);
 
             // --- TAB SWITCHING LOGIC ---
             tabs.addEventListener('click', (e) => {
@@ -182,26 +140,18 @@ tab="codoglyph">Codoglyph Analysis</button>
             });
 
             // --- RENDER FUNCTIONS ---
-            function createNode(content, isToggle = false) {
-                const node = document.createElement('div');
-                node.className = 'tree-node';
-                if (isToggle) node.classList.add('tree-toggle');
+
                 node.innerHTML = content;
                 return node;
             }
+
 
             function renderTreeView(obj, parent) {
                 for (const key in obj) {
                     if (obj.hasOwnProperty(key)) {
                         const value = obj[key];
                         if (typeof value === 'object' && value !== null) {
-const node = createNode(`<span class="tree-toggle">${Array.isArray(value) ? '▾' : '▸'}</span> <span class="tree-
-key">"${key}"</span>: ${Array.isArray(value) ? '[' : '{'}`, true);
-                            const childContainer = document.createElement('div');
-                            childContainer.className = 'tree-node';
-                            if (!Array.isArray(value)) childContainer.style.display = 'none';
-                            renderTreeView(value, childContainer);
-                            node.appendChild(childContainer);
+
                             parent.appendChild(node);
                         } else {
 const valStr = typeof value === 'string' ? `"<span class="tree-value">${value}</span>"` : `<span class="text-
@@ -210,23 +160,7 @@ purple-400">${value}</span>`;
                         }
                     }
                 }
-                if (parent.innerHTML) parent.innerHTML += `${Array.isArray(obj) ? ']' : '}'}`;
 
-                // Add toggle functionality after rendering
-                parent.querySelectorAll('.tree-toggle').forEach(toggle => {
-                    toggle.onclick = (e) => {
-                        e.stopPropagation();
-                        const child = e.target.parentElement.querySelector('.tree-node');
-                        if (child) {
-                            const isOpening = child.style.display === 'none';
-                            child.style.display = isOpening ? 'block' : 'none';
-                            e.target.textContent = isOpening ? '▾' : '▸';
-                        }
-                    };
-                });
-            }
-
-            function jsonToXml(obj, rootName = 'root') {
                 let xml = '';
                 function toXml(value, name, ind) {
                     let xmlPart = '';
@@ -321,8 +255,7 @@ Represents structural modularity.' }
                 codoglyphContainer.innerHTML = html;
             }
 
-            // Initial run with sample data
-            synthesizeBtn.click();
+
         });
     </script>
 </body>
