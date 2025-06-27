@@ -1,12 +1,4 @@
-# SOLVEFORCE.COM
 
-<!-- LOGOS :: RECONCILIATION LOGTIMESTAMP: 2025-06-25 21:22:00 PDT
-CONFLICT: Divergence between branch 'main' and 'codex/review-html-code-for-history-page'.
-RESOLUTION: The two branches were not contradictory but complementary. They have been synthesized into a single,
-logically structured document that proceeds from the project's core philosophy to its utilities and finally to
-its testing procedures. Coherence has been restored. -->
-
-See [SolveForce Convergence Codex](SolveForce_Convergence_Codex.md) for more details.
 
 ## Autonomous Coding Protocol
 

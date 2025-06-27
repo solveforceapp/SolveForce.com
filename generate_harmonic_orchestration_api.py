@@ -27,7 +27,12 @@ openapi_spec = {
                                 "properties": {
                                     "domain": {
                                         "type": "string",
-                                        "enum": ["tectonic", "oceanic", "stellar", "biofield"],
+                                        "enum": [
+                                            "tectonic",
+                                            "oceanic",
+                                            "stellar",
+                                            "biofield",
+                                        ],
                                     },
                                     "coordinates": {
                                         "type": "object",
@@ -41,10 +46,12 @@ openapi_spec = {
                                 "required": ["domain", "coordinates"],
                             }
                         }
-                    }
+                    },
                 },
                 "responses": {
-                    "200": {"description": "Signal orchestration initiated successfully."}
+                    "200": {
+                        "description": "Signal orchestration initiated successfully."
+                    }
                 },
             }
         },
@@ -69,7 +76,9 @@ openapi_spec = {
                     },
                 ],
                 "responses": {
-                    "200": {"description": "Current harmonic resonance state retrieved."}
+                    "200": {
+                        "description": "Current harmonic resonance state retrieved."
+                    }
                 },
             }
         },
