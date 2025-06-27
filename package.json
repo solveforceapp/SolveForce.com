@@ -4,8 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "decode-codex": "node decode_roman_codex.js"
+    "build": "node build.js"
   },
   "keywords": [],
   "author": "",
