@@ -15,8 +15,8 @@ Language, etc.). The tabs provide an intuitive way to explore these different re
         - Input: User-provided JSON. Goal: Deconstruct and re-present.
         - Tree View: Interactive, collapsible tree built with HTML/JS. Interaction: Clicking nodes expands/collapses.
 Justification: Best way to visualize hierarchical data relationships, representing the core semantic structure.
-        - Code Views (JSON/XML): Pre-formatted text blocks with simulated syntax highlighting. Interaction: Copy button.
-          Justification: Shows the direct graphemic representation in different formats.
+        - Code Views (JSON/XML): Preformatted blocks with simple copy buttons.
+          Justification: Display the raw graphemic representation in various formats.
 - Natural Language View: Dynamically generated paragraphs. Interaction: None. Justification: Translates structured
           data into human-readable prose, fulfilling the 'fuse all languages' directive.
 - Codoglyph Analysis: Static table/list. Interaction: None. Justification: Connects the practical symbols (`{`, `[`) to
@@ -25,7 +25,7 @@ Justification: Best way to visualize hierarchical data relationships, representi
     <!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
 
     <title>LOGOS :: Universal Transcoder</title>
-    
+
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -96,7 +96,7 @@ text-lg transition-transform transform hover:scale-105">
 <button class="tab active px-4 py-2 text-sm font-medium rounded-t-md border-b-2" data-tab="tree">Tree View</button>
 <button class="tab px-4 py-2 text-sm font-medium rounded-t-md border-b-2 border-transparent" data-
 tab="json">JSON</button>
-<button class="tab px-4 py-2 text-sm font-medium rounded-t-md border-b-2 border-transparent" data-tab="xml">XML</button>
+<button class="tab px-4 py-2 text-sm font-medium border-b-2 border-transparent" data-tab="xml">XML</button>
 <button class="tab px-4 py-2 text-sm font-medium rounded-t-md border-b-2 border-transparent" data-tab="nlp">Natural
 Language</button>
 <button class="tab px-4 py-2 text-sm font-medium rounded-t-md border-b-2 border-transparent" data-
@@ -150,7 +150,7 @@ tab="codoglyph">Codoglyph Analysis</button>
                 }
             };
             jsonInput.value = JSON.stringify(sampleJson, null, 2);
-            
+
             // --- TAB SWITCHING LOGIC ---
             tabs.addEventListener('click', (e) => {
                 if (e.target.tagName === 'BUTTON') {
@@ -170,7 +170,7 @@ tab="codoglyph">Codoglyph Analysis</button>
                     alert('Invalid JSON input. Please check the syntax.');
                     return;
                 }
-                
+
                 // Clear previous outputs
 [treeContainer, jsonContainer, xmlContainer, nlpContainer, codoglyphContainer].forEach(c => c.innerHTML = '');
 
@@ -289,7 +289,7 @@ li.innerHTML = `A property named <strong>"${key}"</strong> with a value of <stro
                 }
                 parent.appendChild(ul);
             }
-            
+
             function renderCodoglyphAnalysis(inputText) {
                 const analysis = [
 { glyph: '{ }', meaning: 'Object Boundary', description: 'Defines a structured object, a container for key-value pairs.
@@ -303,7 +303,7 @@ or association.' },
 { glyph: ',', meaning: 'Element Separator', description: 'Separates distinct elements within an object or array.
 Represents structural modularity.' }
                 ];
-                
+
                 let html = '<h3 class="text-xl font-semibold mb-4 text-slate-300">Analysis of Core Graphemes</h3>';
                 html += '<div class="space-y-4">';
                 analysis.forEach(item => {
@@ -321,7 +321,7 @@ Represents structural modularity.' }
                 html += '</div>';
                 codoglyphContainer.innerHTML = html;
             }
-            
+
             // Initial run with sample data
             synthesizeBtn.click();
         });
