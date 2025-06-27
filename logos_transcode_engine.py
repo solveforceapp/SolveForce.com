@@ -71,7 +71,15 @@ class LogosEngine:
         return output
 
 
+def main() -> None:
+    """CLI entry point for the transcoding engine."""
+    parser = argparse.ArgumentParser(description="Run the Logos transcoding engine")
+    parser.add_argument("directive", nargs="+", help="Directive string to process")
+    args = parser.parse_args()
 
+    engine = LogosEngine()
+    directive = " ".join(args.directive)
+    result = engine.run_synthesis(directive)
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
     print(result)
