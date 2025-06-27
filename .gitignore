@@ -1,2 +1,4 @@
 unified_harmonics_biofield_mycelium.json
 __pycache__/
+node_modules/
+dist/

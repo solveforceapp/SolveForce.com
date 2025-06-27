@@ -27,16 +27,12 @@ openapi_spec = {
                                 "properties": {
                                     "domain": {
                                         "type": "string",
-                                        "enum": ["tectonic", "oceanic", "stellar", "biofield"],
-                                        "description": "Select the domain to orchestrate.",
-                                    },
-                                    "frequency": {
-                                        "type": "number",
-                                        "description": "Target frequency in Hz to tune and broadcast.",
-                                    },
-                                    "intensity": {
-                                        "type": "number",
-                                        "description": "Signal strength or amplitude level.",
+                                        "enum": [
+                                            "tectonic",
+                                            "oceanic",
+                                            "stellar",
+                                            "biofield",
+                                        ],
                                     },
                                     "coordinates": {
                                         "type": "object",
@@ -47,12 +43,16 @@ openapi_spec = {
                                         "required": ["lat", "lon"],
                                     },
                                 },
-                                "required": ["domain", "frequency", "coordinates"],
+                                "required": ["domain", "coordinates"],
                             }
                         }
+                    },
+                },
+                "responses": {
+                    "200": {
+                        "description": "Signal orchestration initiated successfully."
                     }
                 },
-                "responses": {"200": {"description": "Signal orchestration initiated successfully."}}
             }
         },
         "/query/resonance-state": {
