@@ -162,8 +162,15 @@ purple-400">${value}</span>`;
                 }
 
                 let xml = '';
-                function toXml(value, name, ind) {
-                    let xmlPart = '';
+function renderTreeView(obj, parent, level = 0) {
+                if (level === 0) {
+                    parent.appendChild(document.createTextNode(Array.isArray(obj) ? '[' : '{'));
+                }
+                            renderTreeView(value, childContainer, level + 1);
+                if (level === 0) {
+                    parent.appendChild(document.createTextNode(Array.isArray(obj) ? ']' : '}'));
+                }
+
                     if (value instanceof Array) {
                         for (let i = 0, n = value.length; i < n; i++) {
                             xmlPart += ind + toXml(value[i], name, ind + '\t') + '\n';
