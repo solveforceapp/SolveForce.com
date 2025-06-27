@@ -72,11 +72,4 @@ class LogosEngine:
 
 
 
-    print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
-    print("=" * 60)
-    print(result)
-    print("=" * 60)
 
-
-if __name__ == "__main__":
-    main()
