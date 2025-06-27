@@ -59,6 +59,17 @@ rel="stylesheet">
         .tree-key { color: #93c5fd; } /* blue-300 */
         .tree-value { color: #a7f3d0; } /* emerald-200 */
         .tree-toggle { cursor: pointer; user-select: none; }
+        .copy-btn {
+            position: absolute;
+            top: 0.5rem;
+            right: 0.5rem;
+            font-size: 0.75rem;
+            padding: 0.25rem 0.5rem;
+            background-color: #334155;
+            color: #ffffff;
+            border-radius: 0.25rem;
+        }
+        .copy-btn:hover { background-color: #475569; }
     </style>
 </head>
 <body class="w-full h-screen overflow-hidden p-4">
@@ -106,11 +117,13 @@ tab="codoglyph">Codoglyph Analysis</button>
                     <!-- Tree View -->
                     <div id="tree-content" class="tab-content active mono text-sm"></div>
                     <!-- JSON View -->
-                    <div id="json-content" class="tab-content">
+                    <div id="json-content" class="tab-content relative">
+                        <button id="copy-json" class="copy-btn">Copy</button>
                         <pre class="w-full h-full text-sm mono whitespace-pre-wrap"></pre>
                     </div>
                     <!-- XML View -->
-                    <div id="xml-content" class="tab-content">
+                    <div id="xml-content" class="tab-content relative">
+                        <button id="copy-xml" class="copy-btn">Copy</button>
                         <pre class="w-full h-full text-sm mono whitespace-pre-wrap"></pre>
                     </div>
                     <!-- NLP View -->
@@ -127,13 +140,16 @@ tab="codoglyph">Codoglyph Analysis</button>
             const jsonInput = document.getElementById('json-input');
             const synthesizeBtn = document.getElementById('synthesize-btn');
             const tabs = document.getElementById('tabs');
-            const outputContainer = document.getElementById('output-container');
-
             const treeContainer = document.getElementById('tree-content');
             const jsonContainer = document.getElementById('json-content').querySelector('pre');
             const xmlContainer = document.getElementById('xml-content').querySelector('pre');
+            const copyJsonBtn = document.getElementById('copy-json');
+            const copyXmlBtn = document.getElementById('copy-xml');
             const nlpContainer = document.getElementById('nlp-content');
             const codoglyphContainer = document.getElementById('codoglyph-content');
+
+            copyJsonBtn.onclick = () => navigator.clipboard.writeText(jsonContainer.textContent);
+            copyXmlBtn.onclick = () => navigator.clipboard.writeText(xmlContainer.textContent);
 
             const sampleJson = {
                 "system": "LOGOS",
@@ -202,6 +218,7 @@ key">"${key}"</span>: ${Array.isArray(value) ? '[' : '{'}`, true);
                             if (!Array.isArray(value)) childContainer.style.display = 'none';
                             renderTreeView(value, childContainer);
                             node.appendChild(childContainer);
+                            node.appendChild(document.createTextNode(Array.isArray(value) ? ']' : '}'));
                             parent.appendChild(node);
                         } else {
 const valStr = typeof value === 'string' ? `"<span class="tree-value">${value}</span>"` : `<span class="text-
@@ -210,7 +227,6 @@ purple-400">${value}</span>`;
                         }
                     }
                 }
-                if (parent.innerHTML) parent.innerHTML += `${Array.isArray(obj) ? ']' : '}'}`;
 
                 // Add toggle functionality after rendering
                 parent.querySelectorAll('.tree-toggle').forEach(toggle => {
