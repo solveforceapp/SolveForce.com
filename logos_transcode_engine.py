@@ -71,7 +71,10 @@ class LogosEngine:
         return output
 
 
-
+def main() -> None:
+    engine = LogosEngine()
+    directive = "demo"
+    result = engine.run_synthesis(directive)
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
     print(result)
