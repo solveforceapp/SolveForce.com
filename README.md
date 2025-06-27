@@ -12,6 +12,9 @@ pytest -q
 ```
 
 The `requirements.txt` file includes `PyYAML`, which provides the `yaml` module required by the tests.
+If you encounter `ModuleNotFoundError` or other dependency errors when running
+`pytest`, see the [Interactive Pytest Guide](interactive_pytest_guide.html) for
+troubleshooting steps.
 
 ## Autonomous Coding Protocol
 
