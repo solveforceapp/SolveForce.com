@@ -71,6 +71,7 @@ class LogosEngine:
         return output
 
 
+def main() -> None:
 
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
@@ -80,3 +81,7 @@ class LogosEngine:
 
 if __name__ == "__main__":
     main()
+
+
+
+
