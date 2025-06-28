@@ -72,12 +72,7 @@ class LogosEngine:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Run the LOGOS transcoding engine")
-    parser.add_argument("directive", nargs="*", help="Directive text to process")
-    args = parser.parse_args()
-    text = " ".join(args.directive) if args.directive else "demo"
-    engine = LogosEngine()
-    result = engine.run_synthesis(text)
+
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
     print(result)
