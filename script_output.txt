@@ -1,0 +1,143 @@
+--- Organized Languages ---
+
+## Latin Script:
+---
+### Indo-European:
+- Czech
+- Danish
+- Dutch
+- English
+- French
+- German
+- Italian
+- Norwegian
+- Polish
+- Portuguese
+- Spanish
+- Swedish
+### Niger-Congo:
+- Swahili
+- Yoruba
+- Zulu
+### Turkic:
+- Turkish
+### Uralic:
+- Finnish
+- Hungarian
+### Austroasiatic:
+- Vietnamese
+
+## Cyrillic Script:
+---
+### Indo-European:
+- Bulgarian
+- Macedonian
+- Russian
+- Serbian
+- Ukrainian
+### Turkic:
+- Kazakh
+- Kyrgyz
+### Mongolic:
+- Mongolian
+
+## Arabic Script:
+---
+### Afro-Asiatic:
+- Arabic
+### Indo-European:
+- Farsi
+- Kurdish
+- Pashto
+- Sindhi
+- Urdu
+
+## Japanese Scripts:
+---
+### Japonic:
+- Japanese
+
+## Korean Script:
+---
+### Koreanic:
+- Korean
+
+## Han Script:
+---
+### Sino-Tibetan:
+- Chinese (Mandarin)
+
+## Devanagari Script:
+---
+### Indo-European:
+- Hindi
+- Marathi
+- Nepali
+- Sanskrit
+### Unknown Family:
+- Devanagari
+
+## Hebrew Script:
+---
+### Afro-Asiatic:
+- Hebrew
+
+## Greek Script:
+---
+### Indo-European:
+- Greek
+
+## Armenian Script:
+---
+### Indo-European:
+- Armenian
+
+## Georgian Script:
+---
+### Kartvelian:
+- Georgian
+
+## Ethiopic Script:
+---
+### Afro-Asiatic:
+- Amharic
+
+## Thai Script:
+---
+### Tai-Kadai:
+- Thai
+
+## Tamil Script:
+---
+### Dravidian:
+- Tamil
+
+## Telugu Script:
+---
+### Dravidian:
+- Telugu
+
+## Kannada Script:
+---
+### Dravidian:
+- Kannada
+
+## Malayalam Script:
+---
+### Dravidian:
+- Malayalam
+
+## Myanmar Script:
+---
+### Sino-Tibetan:
+- Burmese
+
+## Khmer Script:
+---
+### Austroasiatic:
+- Khmer
+
+## Lao Script:
+---
+### Tai-Kadai:
+- Lao
