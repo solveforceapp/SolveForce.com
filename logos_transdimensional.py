@@ -86,11 +86,10 @@ def main() -> None:
         "the communicate and transmute all frequencies transdimensionally "
         "communicating interoperably autonomically"
     )
-    engine = LogosEngine()
-    result = engine.run_synthesis(text)
+
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
-    print(result)
+    print(synthesis_result)
     print("=" * 60)
 
 
