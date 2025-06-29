@@ -1,0 +1,14 @@
+{
+  "CODECS_REFERENCE": {
+    "description": "Glossary of CODECs used in SolveForce network",
+    "entries": []
+  },
+  "CODEX_REFERENCE": {
+    "description": "Glossary of CODEX concepts used in SolveForce network",
+    "entries": []
+  },
+  "RELATIONAL_NETWORK": {
+    "description": "Mapping of relationships between CODECs and CODEX elements",
+    "links": []
+  }
+}
