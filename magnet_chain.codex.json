@@ -1,0 +1,53 @@
+{
+  "meta": {
+    "title": "Magnet Chain Codex",
+    "description": "Magnet Chain aligns attraction and repulsion across harmonic systems via magnetic resonance.",
+    "version": "1.0",
+    "created_at": "2025-06-28T00:17:50Z"
+  },
+  "chain_name": "MagnetChain",
+  "references": [
+    "iron_chain.json",
+    "ground_chain.json",
+    "earth_chain.json",
+    "anchor_chain.json"
+  ],
+  "key_elements": {
+    "magnetism": {
+      "natural_sources": [
+        "Lodestone (magnetite)",
+        "Earth’s geomagnetic field"
+      ],
+      "synthetic_sources": [
+        "Electromagnets",
+        "Rare-earth magnets",
+        "Magnetic coils and inductors"
+      ],
+      "applications": [
+        "Navigation",
+        "Data storage",
+        "Signal modulation",
+        "Medical imaging (MRI)"
+      ]
+    },
+    "symbolism": {
+      "etymology": "Greek 'magnētis [lithos]' meaning 'Magnesian stone'",
+      "conceptual_roles": [
+        "Attraction/repulsion",
+        "Alignment",
+        "Resonance",
+        "Polarity and direction"
+      ]
+    }
+  },
+  "integration": {
+    "fields_aligned": [
+      "Electromagnetic spectrum",
+      "Biofield synchronization",
+      "Semantic polarization",
+      "Digital signal orientation"
+    ],
+    "logic": "Magnets orient systems by interpreting force, aligning frequencies, and creating coherence."
+  },
+  "status": "active"
+}
