@@ -35,6 +35,21 @@
                 "frequency mapping",
                 "LCNH"
             ]
+        },
+        {
+            "module": "Magnet Chain Codex",
+            "filename": "magnet_chain.codex.json",
+            "codex_id": "MCHAIN-20250628-001",
+            "registered_on": "2025-06-28T00:17:50Z",
+            "author": "SolveForce Systems",
+            "version": "1.0.0",
+            "description": "Codex describing magnetic alignment across symbolic and physical systems.",
+            "tags": [
+                "magnetism",
+                "orientation",
+                "resonance",
+                "polarity"
+            ]
         }
     ]
 }
