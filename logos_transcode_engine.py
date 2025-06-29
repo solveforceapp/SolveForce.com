@@ -77,10 +77,10 @@ def main() -> None:
     args = parser.parse_args()
     text = " ".join(args.directive) if args.directive else "demo"
     engine = LogosEngine()
-    result = engine.run_synthesis(text)
+    synthesis_result = engine.run_synthesis(text)
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
-    print(result)
+    print(synthesis_result)
     print("=" * 60)
 
 

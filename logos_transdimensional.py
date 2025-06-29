@@ -81,8 +81,8 @@ if __name__ == "__main__":
         "the communicate and transmute all frequencies transdimensionally "
         "communicating interoperably autonomically"
     )
-    result = engine.run_synthesis(directive)
+    synthesis_result = engine.run_synthesis(directive)
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
-    print(result)
+    print(synthesis_result)
     print("=" * 60)
