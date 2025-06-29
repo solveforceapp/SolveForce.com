@@ -8,6 +8,9 @@ The word "autonomous" comes from the Greek *autonomos* (self-law),
 emphasizing self-governance and consistent operation.
 """
 
+from pathlib import Path
+import json
+
 LANGUAGE_MAPPING = {
     "EN": "English",
     "ES": "Spanish",
@@ -17,6 +20,15 @@ LANGUAGE_MAPPING = {
     "JP": "Japanese",
     "CN": "Chinese",
 }
+
+
+def load_language_codex(path: str = "language_codecs.json") -> dict:
+    """Return the language codec metadata if available."""
+    file_path = Path(path)
+    if not file_path.is_file():
+        return {}
+    with file_path.open("r", encoding="utf-8") as file:
+        return json.load(file)
 
 
 def transcode_language(code):
