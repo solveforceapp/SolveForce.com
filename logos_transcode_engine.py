@@ -7,7 +7,7 @@ class LogosEngine:
     
     def harmonic_signature(self, text: str) -> str:
         return hashlib.sha256(text.encode("utf-8")).hexdigest()
-    
+
     def graphemic_hash(self, text: str) -> str:
         """Generate a graphemic hash for the given text."""
         return hashlib.md5(text.encode("utf-8")).hexdigest()
