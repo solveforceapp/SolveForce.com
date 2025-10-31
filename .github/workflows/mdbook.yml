@@ -40,6 +40,8 @@ jobs:
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v5
+        # Note: GitHub Pages must be manually enabled in repository settings
+        # Settings > Pages > Source: GitHub Actions
       - name: Build with mdBook
         run: mdbook build
       - name: Upload artifact
