@@ -27,10 +27,8 @@ jobs:
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
-        with:
-          # Enable GitHub Pages programmatically if not already enabled
-          # This fixes the "Get Pages site failed / Not Found" error
-          enablement: true
+        # Note: GitHub Pages must be manually enabled in repository settings
+        # Settings > Pages > Source: GitHub Actions
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
