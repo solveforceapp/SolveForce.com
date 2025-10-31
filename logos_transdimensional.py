@@ -1,4 +1,5 @@
-"""LOGOS :: Transdimensional Transcoding Engine
+"""
+LOGOS :: Transdimensional Transcoding Engine
 
 This module converts human-readable text into a graphemic hash, verifies it, and
 transmutes the result into a symbolic frequency. It can also generate a simple
@@ -87,9 +88,14 @@ def main() -> None:
         "communicating interoperably autonomically"
     )
 
+    # Instantiate engine and produce the expected synthesis_result
+    engine = LogosEngine()
+    synthesis_result = engine.run_synthesis(text)
+
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
-    print(synthesis_result)
+    from pprint import pprint
+    pprint(synthesis_result, width=120)
     print("=" * 60)
 
 
