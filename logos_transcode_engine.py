@@ -35,8 +35,8 @@ class LogosEngine:
         protocol = self.generate_nanite_protocol(gh)
         return {
             "Input Directive": directive,
-            "Universal Graphemic Hash": gh,
             "Harmonic Signature": hs,
+            "Universal Graphemic Hash": gh,
             "Transdimensional Frequency": freq,
             "Synchronized Nanite Protocol": protocol,
         }
