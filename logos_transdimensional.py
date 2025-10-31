@@ -1,4 +1,5 @@
-"""LOGOS :: Transdimensional Transcoding Engine
+"""
+LOGOS :: Transdimensional Transcoding Engine
 
 This module converts human-readable text into a graphemic hash, verifies it, and
 transmutes the result into a symbolic frequency. It can also generate a simple
@@ -7,6 +8,7 @@ nanite protocol for autonomous processing.
 
 from __future__ import annotations
 
+import argparse
 import hashlib
 import time
 
@@ -74,15 +76,28 @@ class LogosEngine:
         }
 
 
-if __name__ == "__main__":
-    engine = LogosEngine()
-    directive = (
+def main() -> None:
+    parser = argparse.ArgumentParser(
+        description="Run the LOGOS transdimensional transcoding engine"
+    )
+    parser.add_argument("directive", nargs="*", help="Directive text to process")
+    args = parser.parse_args()
+    text = " ".join(args.directive) if args.directive else (
         "transcode all graphemes into interchangeable languages "
         "the communicate and transmute all frequencies transdimensionally "
         "communicating interoperably autonomically"
     )
-    result = engine.run_synthesis(directive)
+
+    # Instantiate engine and produce the expected synthesis_result
+    engine = LogosEngine()
+    synthesis_result = engine.run_synthesis(text)
+
     print("LOGOS :: FINAL SYNTHESIZED OUTPUT")
     print("=" * 60)
-    print(result)
+    from pprint import pprint
+    pprint(synthesis_result, width=120)
     print("=" * 60)
+
+
+if __name__ == "__main__":
+    main()

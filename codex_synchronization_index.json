@@ -80,6 +80,32 @@
                 "intelligence_sync": "AICU-Aware Distributed Fabric",
                 "splicing_mechanism": "Recursive Linguistic Convergence"
             }
+        },
+        {
+            "id": "CIF-HG-20250620-001",
+            "title": "National Critical Infrastructure Harmonic Governance",
+            "codex_hash": "40fa2c5f1aede110d32f9cfc212230f9c895659ddcb9fd77e824a83f06a0a05d",
+            "file": "harmonic_voltage_with_critical_infra.json",
+            "keywords": [
+                "harmonics",
+                "critical infrastructure",
+                "resonance"
+            ],
+            "interoperability": {
+                "supported_languages": [
+                    "Python",
+                    "JavaScript"
+                ],
+                "bridging_frameworks": [
+                    "Codoglyph Translator"
+                ]
+            },
+            "resonance_alignment": {
+                "frequency": "7.83Hz",
+                "semantic_layer": "Harmonic Governance",
+                "intelligence_sync": "AICU-Aware Distributed Fabric",
+                "splicing_mechanism": "Critical Infrastructure Tuning"
+            }
         }
     ]
 }
