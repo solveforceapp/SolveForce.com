@@ -25,7 +25,7 @@ class LogosEngine:
         freq = base + (len(grapheme) * factor) / 10
         return f"{freq:.6f} THz"
 
-    def generate_nanite_protocol(self, grapheme: str) -> list:
+    def generate_nanite_protocol(self, grapheme: str) -> list[str]:
         size = 32
         return [grapheme[i:i + size] for i in range(0, len(grapheme), size)]
 
