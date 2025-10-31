@@ -49,13 +49,20 @@ FREQUENCY_CONSTANTS = {
 }
 
 
+GRAPHEME_MAP = {chr(i + 97): f"{i + 1:02x}" for i in range(26)}
+
+FREQUENCY_CONSTANTS = {
+    "SCHUMANN_RESONANCE": 7.83,
+    "GOLDEN_RATIO": 1.618,
+}
+
+
 class LogosEngine:
 
     def harmonic_signature(self, text: str) -> str:
         """Generate a verifiable harmonic signature for the directive."""
         self.log_event("Creating harmonic signature")
         return hashlib.sha256(text.encode("utf-8")).hexdigest()
-
 
         base = FREQUENCY_CONSTANTS["SCHUMANN_RESONANCE"]
         factor = FREQUENCY_CONSTANTS["GOLDEN_RATIO"]
@@ -71,10 +78,4 @@ class LogosEngine:
         protocol = self.generate_nanite_protocol(gh)
         return {
             "Input Directive": directive,
-            "Harmonic Signature": hs,
-            "Universal Graphemic Hash": gh,
-            "Transdimensional Frequency": freq,
-            "Synchronized Nanite Protocol": protocol,
-        }
 
-__all__ = ["LogosEngine"]
