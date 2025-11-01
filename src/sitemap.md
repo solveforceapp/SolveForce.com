@@ -22,6 +22,26 @@ Start here to get up and running quickly.
 
 ---
 
+## 🏭 Industries
+
+Specialized solutions for diverse industry sectors.
+
+- [Industry Overview](industries/index.md) - Complete industry solutions overview
+- [Healthcare](industries/healthcare.md) - HIPAA, Telemedicine, EHR, Low-latency solutions
+- [Finance](industries/finance.md) - PCI DSS, Low-latency Trading, Fraud AI solutions
+- [Government](industries/government.md) - FedRAMP, NIST, Crisis Response solutions
+- [Enterprise](industries/enterprise.md) - SD-WAN, Multicloud, ISO 27001, XDR solutions
+- [Education](industries/education.md) - District Broadband, Identity Wi-Fi solutions
+- [Smart Cities](industries/smart-cities.md) - IoT, Edge Analytics, Resilience solutions
+- [Energy & Utilities](industries/energy-utilities.md) - OT/IT Convergence, SCADA Security
+- [Retail](industries/retail.md) - POS Reliability, Guest Wi-Fi, Loss Prevention
+- [Logistics](industries/logistics.md) - Fleet Connectivity, Warehouse IoT solutions
+- [Hospitality](industries/hospitality.md) - Guest Wi-Fi, PMS Integration solutions
+- [Media](industries/media.md) - CDN, Live Streaming, DRM solutions
+- [Agriculture](industries/agriculture.md) - Ag-IoT, Remote Sensing, Drone Analytics
+
+---
+
 ## 🛠️ Services
 
 Comprehensive telecommunications and IT solutions.
@@ -235,6 +255,21 @@ SOLVEFORCE.COM/
 │   │   ├── installation.md
 │   │   └── configuration.md
 │   │
+│   ├── industries/        # Industry solutions (13 pages)
+│   │   ├── index.md
+│   │   ├── healthcare.md
+│   │   ├── finance.md
+│   │   ├── government.md
+│   │   ├── enterprise.md
+│   │   ├── education.md
+│   │   ├── smart-cities.md
+│   │   ├── energy-utilities.md
+│   │   ├── retail.md
+│   │   ├── logistics.md
+│   │   ├── hospitality.md
+│   │   ├── media.md
+│   │   └── agriculture.md
+│   │
 │   ├── services/          # Service documentation (12 pages)
 │   │   ├── telecommunications.md
 │   │   ├── network-infrastructure.md
@@ -297,12 +332,12 @@ SOLVEFORCE.COM/
 └── book/                  # Generated output (gitignored)
 ```
 
-**Total Pages**: 75+ documentation pages (65 base + 10 Axionomic Codex)
+**Total Pages**: 90+ documentation pages (75 base + 13 industries + 10 Axionomic Codex)
 
 ---
 
-**Last Updated**: October 31, 2025  
-**Version**: v5.13 (Axionomic Codex + Terminomics Integration)  
+**Last Updated**: November 1, 2025  
+**Version**: v5.18 (Axionomic Codex + Industry Solutions)  
 **Build System**: mdbook (Rust-based static site generator)  
-**Framework**: 125 Nomos, 8 operators, Cₛ=1.000  
+**Framework**: 126 Nomos, 9 operators, Cₛ=1.000  
 **External Links**: [Terminomics Wiki](https://github.com/solveforceapp/terminomics/wiki)

@@ -39,6 +39,22 @@
 - [Installation](./getting-started/installation.md)
 - [Configuration](./getting-started/configuration.md)
 
+# 🏭 Industries
+
+- [Industry Overview](./industries/index.md)
+- [🏥 Healthcare](./industries/healthcare.md)
+- [🏦 Finance](./industries/finance.md)
+- [🏛️ Government](./industries/government.md)
+- [🏢 Enterprise](./industries/enterprise.md)
+- [🎓 Education](./industries/education.md)
+- [🏙️ Smart Cities](./industries/smart-cities.md)
+- [⚡ Energy & Utilities](./industries/energy-utilities.md)
+- [🛍️ Retail](./industries/retail.md)
+- [🚛 Logistics](./industries/logistics.md)
+- [🏨 Hospitality](./industries/hospitality.md)
+- [🎬 Media](./industries/media.md)
+- [🌾 Agriculture](./industries/agriculture.md)
+
 # Services
 
 - [Telecommunications](./services/telecommunications.md)
