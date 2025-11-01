@@ -8,8 +8,6 @@
 
 ---
 
-# 🧩 The Five Pillars
-
 - [🌐 Connectivity](./pillars/connectivity.md)
 - [📞 Phone & Voice](./pillars/phone.md)
 - [☁️ Cloud](./pillars/cloud.md)
@@ -18,8 +16,6 @@
 - [🖧 Networks & Data Centers](./pillars/networks.md)
 
 ---
-
-# 🇺🇸 Coverage Areas
 
 - [🗺️ All 50 States](./states/index.md)
 - [🏛️ Alabama](./states/alabama.md)
@@ -75,8 +71,6 @@
 
 ---
 
-# 📚 Axionomic Codex v5.18
-
 - [🏠 Codex Overview](./codex/index.md)
 - [📖 Canonical Litany](./codex/canonical-litany.md)
 - [📝 Terminomics](./codex/terminomics.md)
@@ -90,19 +84,19 @@
 
 ---
 
-# Getting Started
-
 - [Quick Start](./getting-started/quick-start.md)
 - [Installation](./getting-started/installation.md)
 - [Configuration](./getting-started/configuration.md)
 
-# 📞 Service Providers
+---
 
 - [Provider Directory](./providers/index.md)
 - [2talk](./providers/2talk.md)
 - [8×8](./providers/8x8.md)
 
-# 🏭 Industries
+---
+
+---
 
 - [Industry Overview](./industries/index.md)
 - [🏥 Healthcare](./industries/healthcare.md)
@@ -118,7 +112,9 @@
 - [🎬 Media](./industries/media.md)
 - [🌾 Agriculture](./industries/agriculture.md)
 
-# Services
+---
+
+---
 
 - [Telecommunications](./services/telecommunications.md)
   - [Voice Services](./services/voice-services.md)
@@ -133,14 +129,16 @@
   - [Contact Center](./services/contact-center.md)
   - [Collaboration Tools](./services/collaboration-tools.md)
 
-# User Guide
+---
+
+---
 
 - [Account Management](./guide/account-management.md)
 - [Service Portal](./guide/service-portal.md)
 - [Support & Tickets](./guide/support-tickets.md)
 - [Billing & Payments](./guide/billing-payments.md)
 
-# API Reference
+---
 
 - [API Overview](./api/overview.md)
 - [Authentication](./api/authentication.md)
@@ -151,28 +149,28 @@
 - [SDKs](./api/sdks.md)
 - [Rate Limits](./api/rate-limits.md)
 
-# Integration
+---
 
 - [Third-Party Integrations](./integration/third-party.md)
 - [Webhooks](./integration/webhooks.md)
 - [Single Sign-On](./integration/sso.md)
 - [API Keys](./integration/api-keys.md)
 
-# Troubleshooting
+---
 
 - [Common Issues](./troubleshooting/common-issues.md)
 - [Network Diagnostics](./troubleshooting/network-diagnostics.md)
 - [Service Status](./troubleshooting/service-status.md)
 - [FAQ](./troubleshooting/faq.md)
 
-# Resources
+---
 
 - [Case Studies](./resources/case-studies.md)
 - [White Papers](./resources/white-papers.md)
 - [Compliance & Security](./resources/compliance.md)
 - [SLAs](./resources/slas.md)
 
-# Development
+---
 
 - [Contributing](./development/contributing.md)
 - [Code Standards](./development/code-standards.md)
@@ -180,8 +178,6 @@
 - [Deployment](./development/deployment.md)
 
 ---
-
-# Appendix
 
 - [Glossary](./appendix/glossary.md)
 - [License](./appendix/license.md)
