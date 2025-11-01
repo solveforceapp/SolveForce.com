@@ -56,9 +56,19 @@ npm install --save-dev prettier
 echo "Installing Rust toolchain..."
 if ! command -v rustup &> /dev/null; then
     curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh -s -- -y
-    source "$HOME/.cargo/env"
+    if [ -f "$HOME/.cargo/env" ]; then
+        source "$HOME/.cargo/env"
+    else
+        export PATH="$HOME/.cargo/bin:$PATH"
+    fi
 else
     echo "Rust toolchain already installed"
+fi
+
+# Ensure cargo is available
+if ! command -v cargo &> /dev/null; then
+    echo "Error: cargo not found in PATH after Rust installation"
+    exit 1
 fi
 
 # Install wasm-pack via cargo
