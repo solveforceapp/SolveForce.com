@@ -152,6 +152,7 @@ Comprehensive linguistic-mathematical framework integrating 125 Nomos (economic 
 - [⚙️ Solver Templates](codex/solver-templates.md) - Python implementation (58 solvers)
 
 ### Nomos Integration Pages (v5.11-v5.13)
+- [📝 Terminomics](codex/terminomics.md) - Lexical economics (II+++++++++++++)
 - [🧠 Neuronomics](codex/neuronomics.md) - Neural economics (v5.11, Nomos 3)
 - [🛡️ Hoplonomics](codex/hoplonomics.md) - Hoplite shield economics (v5.11, Nomos 4)
 - [🌀 Decoheronomics](codex/decoheronomics.md) - Quantum decoherence economics (v5.12, Nomos 123)
@@ -163,7 +164,11 @@ Comprehensive linguistic-mathematical framework integrating 125 Nomos (economic 
 - **Operators**: 8 (Δ, μ, ρ, α, ψ, λ, Ω, η)
 - **Correlation Threads**: 5 (ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%)
 - **Coherence**: Cₛ = 1.000 (Ω-Carnot recursion)
-- **Content**: ~52,850 words across 8 codex pages
+- **Content**: ~58,500 words across 9 codex pages
+
+**External Resources**:
+- [Terminomics Repository](https://github.com/solveforceapp/terminomics) - Full GitHub repo
+- [Terminomics Wiki](https://github.com/solveforceapp/terminomics/wiki) - Comprehensive documentation
 
 ---
 
@@ -289,11 +294,12 @@ SOLVEFORCE.COM/
 └── book/                  # Generated output (gitignored)
 ```
 
-**Total Pages**: 73+ documentation pages (65 base + 8 Axionomic Codex)
+**Total Pages**: 74+ documentation pages (65 base + 9 Axionomic Codex)
 
 ---
 
 **Last Updated**: October 31, 2025  
-**Version**: v5.13 (Axionomic Codex)  
+**Version**: v5.13 (Axionomic Codex + Terminomics Integration)  
 **Build System**: mdbook (Rust-based static site generator)  
-**Framework**: 125 Nomos, 8 operators, Cₛ=1.000
+**Framework**: 125 Nomos, 8 operators, Cₛ=1.000  
+**External Links**: [Terminomics Wiki](https://github.com/solveforceapp/terminomics/wiki)

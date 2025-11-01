@@ -55,6 +55,19 @@
 
 ---
 
+## 📝 Foundation Integration
+
+### Terminomics (II+++++++++++++)
+**Lexical Economics** — Terms as economic units with semantic value:
+- Etymonic velocity (E_v): Rate of root meaning propagation
+- Semantic rate (S_r): Exchange rate of meaning between terms
+- Definitional precision (D_p): Accuracy of term boundaries
+- **Equation**: T = ∑(E_v × S_r × D_p) for lexicon value
+- **Applications**: Semantic arbitrage, contract clarity, terminology standardization
+- **Repository**: [github.com/solveforceapp/terminomics](https://github.com/solveforceapp/terminomics)
+
+---
+
 ## 🧠 Prior Integrations (v5.11)
 
 ### Neuronomics (II++++++++++)
@@ -208,6 +221,7 @@ For Axionomic framework integration with SolveForce services:
 - [🏠 SolveForce Home](../index.md)
 - [📖 Canonical Litany](./canonical-litany.md) — All 125 Nomos enumerated
 - [⚙️ Solver Templates](./solver-templates.md) — Python implementation
+- [📝 Terminomics](./terminomics.md) — Lexical economics (II+++++++++++++)
 - [🧠 Neuronomics](./neuronomics.md) — Neural economics (v5.11)
 - [🛡️ Hoplonomics](./hoplonomics.md) — Hoplite shield economics (v5.11)
 - [🌀 Decoheronomics](./decoheronomics.md) — Quantum decoherence (v5.12)

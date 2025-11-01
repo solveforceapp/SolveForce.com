@@ -18,10 +18,12 @@
 
 | # | Nomos | Greek Etymology | Latin Translation | Operator | Description |
 |---|-------|----------------|-------------------|----------|-------------|
-| 1 | **Terminomics** | *terma* (τέρμα) = boundary, end | *terminus* = boundary stone | Δ | Science of terminology, boundary definitions |
+| 1 | **[Terminomics](./terminomics.md)** | *terma* (τέρμα) = boundary, end | *terminus* = boundary stone | Δ | Science of terminology, boundary definitions |
 | 2 | **Nomenomics** | *nomen* (ὄνομα) = name | *nomen* = name, reputation | Δ | Science of naming, nomenclature systems |
 
 **Tier Purpose**: Establish linguistic foundations — all knowledge begins with naming and defining boundaries.
+
+**Deep Dive**: [📝 Terminomics Full Page](./terminomics.md) — Lexical economics with etymonic velocity, semantic rates, and definitional precision.
 
 ---
 
@@ -308,10 +310,18 @@ For canonical litany integration with SolveForce services:
 ## 🔗 Quick Links
 
 - [🏠 Codex Home](./index.md) — Axionomic framework overview
+- [📝 Terminomics](./terminomics.md) — Lexical economics (Nomos 1)
 - [🧠 Neuronomics](./neuronomics.md) — Neural economics (Nomos 3)
 - [🛡️ Hoplonomics](./hoplonomics.md) — Hoplite economics (Nomos 4)
+- [🌀 Decoheronomics](./decoheronomics.md) — Quantum decoherence (Nomos 123)
+- [🧬 Neuromorphinomics](./neuromorphinomics.md) — Neuromorphic computing (Nomos 124)
+- [🌡️ Thermodynomics](./thermodynomics.md) — Thermodynamic economics (Nomos 125)
 - [⚙️ Solver Templates](./solver-templates.md) — Python implementation
 - [📋 Site Directory](../sitemap.md) — Complete documentation map
+
+**External Resources**:
+- [Terminomics GitHub](https://github.com/solveforceapp/terminomics) — Full repository
+- [Terminomics Wiki](https://github.com/solveforceapp/terminomics/wiki) — Comprehensive documentation
 
 ---
 

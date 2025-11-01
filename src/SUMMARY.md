@@ -21,10 +21,11 @@
 
 - [🏠 Codex Overview](./codex/index.md)
 - [📖 Canonical Litany](./codex/canonical-litany.md)
+- [📝 Terminomics](./codex/terminomics.md)
 - [🧠 Neuronomics](./codex/neuronomics.md)
 - [🛡️ Hoplonomics](./codex/hoplonomics.md)
-- [� Decoheronomics](./codex/decoheronomics.md)
-- [� Neuromorphinomics](./codex/neuromorphinomics.md)
+- [🌀 Decoheronomics](./codex/decoheronomics.md)
+- [🧬 Neuromorphinomics](./codex/neuromorphinomics.md)
 - [🌡️ Thermodynomics](./codex/thermodynomics.md)
 - [⚙️ Solver Templates](./codex/solver-templates.md)
 
