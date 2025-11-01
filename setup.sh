@@ -52,6 +52,33 @@ pip install flake8
 echo "Installing Prettier..."
 npm install --save-dev prettier
 
+# Install Rust toolchain for WASM and mdBook support
+echo "Installing Rust toolchain..."
+if ! command -v rustup &> /dev/null; then
+    curl --proto '=https' --tlsv1.2 https://sh.rustup.rs -sSf | sh -s -- -y
+    if [ -f "$HOME/.cargo/env" ]; then
+        source "$HOME/.cargo/env"
+    else
+        export PATH="$HOME/.cargo/bin:$PATH"
+    fi
+else
+    echo "Rust toolchain already installed"
+fi
+
+# Ensure cargo is available
+if ! command -v cargo &> /dev/null; then
+    echo "Error: cargo not found in PATH after Rust installation"
+    exit 1
+fi
+
+# Install wasm-pack via cargo
+echo "Installing wasm-pack..."
+cargo install wasm-pack
+
+# Install mdBook
+echo "Installing mdBook..."
+cargo install mdbook
+
 # Clean up
 echo "Cleaning up unnecessary packages..."
 sudo apt autoremove -y
@@ -64,5 +91,17 @@ npm -v
 yarn -v
 pytest --version
 python3 -c "import requests; print(requests.__version__)"
+
+# Verify Rust toolchain installation
+if command -v rustc &> /dev/null; then
+    rustc --version
+    cargo --version
+    if command -v wasm-pack &> /dev/null; then
+        wasm-pack --version
+    fi
+    if command -v mdbook &> /dev/null; then
+        mdbook --version
+    fi
+fi
 
 echo "Core system foundation is ready."
