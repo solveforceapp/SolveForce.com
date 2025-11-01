@@ -1,5 +1,23 @@
-unified_harmonics_biofield_mycelium.json
-__pycache__/
-node_modules/
-dist/
+# .gitignore for mdbook project
+
+# Generated book output
 book/
+*.html
+
+# Backup files
+*~
+*.swp
+*.bak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# Build artifacts
+target/
+Cargo.lock

@@ -1,38 +1,80 @@
 # Summary
 
-[Introduction](README.md)
+[Introduction](./introduction.md)
 
-# Codex Documentation
+---
 
-- [Alpha Codex](Alpha_Codex.md)
-- [Delta Codex](Delta_Codex.md)
-- [Lambda Codex](Lambda_Codex.md)
-- [Omega Codex](Omega_Codex.md)
+# Getting Started
 
-# Architecture & Systems
+- [Quick Start](./getting-started/quick-start.md)
+- [Installation](./getting-started/installation.md)
+- [Configuration](./getting-started/configuration.md)
 
-- [Architecture of Coherence v3.2](Architecture_of_Coherence_v3_2.md)
-- [LOGOS Transdimensional Engine](LOGOS_Transdimensional_Engine.md)
-- [Language Fusion Codex](Language_Fusion_Codex.md)
+# Services
 
-# Unified Codices
+- [Telecommunications](./services/telecommunications.md)
+  - [Voice Services](./services/voice-services.md)
+  - [Data Services](./services/data-services.md)
+  - [Cloud Services](./services/cloud-services.md)
+- [IT Solutions](./services/it-solutions.md)
+  - [Network Infrastructure](./services/network-infrastructure.md)
+  - [Cybersecurity](./services/cybersecurity.md)
+  - [Managed Services](./services/managed-services.md)
+- [Business Solutions](./services/business-solutions.md)
+  - [UCaaS](./services/ucaas.md)
+  - [Contact Center](./services/contact-center.md)
+  - [Collaboration Tools](./services/collaboration-tools.md)
 
-- [Unified Codex of Greek Hebrew Latin](Unified_Codex_of_Greek_Hebrew_Latin.md)
-- [Unified Codex of Greek Hebrew and Latin Scripts](Unified_Codex_of_Greek_Hebrew_and_Latin_Scripts.md)
-- [SolveForce Convergence Codex](SolveForce_Convergence_Codex.md)
-- [Recursive Opposition Harmonic Fusion Codex](Recursive_Opposition_Harmonic_Fusion_Codex.md)
+# User Guide
 
-# Error Handling
+- [Account Management](./guide/account-management.md)
+- [Service Portal](./guide/service-portal.md)
+- [Support & Tickets](./guide/support-tickets.md)
+- [Billing & Payments](./guide/billing-payments.md)
 
-- [CloudFront 413 Error Codex](CloudFront_413_Error_Codex.md)
-- [Organized Error Report](organized_error_report.md)
+# API Reference
 
-# Reference Materials
+- [API Overview](./api/overview.md)
+- [Authentication](./api/authentication.md)
+- [Endpoints](./api/endpoints.md)
+  - [Services API](./api/services.md)
+  - [Billing API](./api/billing.md)
+  - [Support API](./api/support.md)
+- [SDKs](./api/sdks.md)
+- [Rate Limits](./api/rate-limits.md)
 
-- [Global Codex](global_codex.md)
-- [Roman Codex Table](roman_codex_table.md)
-- [Domain Portfolio AGENTS](domain_portfolio_AGENTS.md)
+# Integration
 
-# Security
+- [Third-Party Integrations](./integration/third-party.md)
+- [Webhooks](./integration/webhooks.md)
+- [Single Sign-On](./integration/sso.md)
+- [API Keys](./integration/api-keys.md)
 
-- [Security Policy](SECURITY.md)
+# Troubleshooting
+
+- [Common Issues](./troubleshooting/common-issues.md)
+- [Network Diagnostics](./troubleshooting/network-diagnostics.md)
+- [Service Status](./troubleshooting/service-status.md)
+- [FAQ](./troubleshooting/faq.md)
+
+# Resources
+
+- [Case Studies](./resources/case-studies.md)
+- [White Papers](./resources/white-papers.md)
+- [Compliance & Security](./resources/compliance.md)
+- [SLAs](./resources/slas.md)
+
+# Development
+
+- [Contributing](./development/contributing.md)
+- [Code Standards](./development/code-standards.md)
+- [Testing](./development/testing.md)
+- [Deployment](./development/deployment.md)
+
+---
+
+# Appendix
+
+- [Glossary](./appendix/glossary.md)
+- [License](./appendix/license.md)
+- [Contact](./appendix/contact.md)
