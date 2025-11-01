@@ -2,6 +2,7 @@
 
 [Introduction](./introduction.md)
 [🏠 SolveForce Home](./index.md)
+[🏗️ Site Architecture](./architecture.md)
 [📋 Complete Site Directory](./sitemap.md)
 
 ---
@@ -17,7 +18,7 @@
 
 ---
 
-# 📚 Axionomic Codex v5.13
+# 📚 Axionomic Codex v5.18
 
 - [🏠 Codex Overview](./codex/index.md)
 - [📖 Canonical Litany](./codex/canonical-litany.md)
@@ -27,6 +28,7 @@
 - [🌀 Decoheronomics](./codex/decoheronomics.md)
 - [🧬 Neuromorphinomics](./codex/neuromorphinomics.md)
 - [🌡️ Thermodynomics](./codex/thermodynomics.md)
+- [🛸 Xenonomics](./codex/xenonomics.md)
 - [⚙️ Solver Templates](./codex/solver-templates.md)
 
 ---
