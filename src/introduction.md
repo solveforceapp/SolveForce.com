@@ -11,6 +11,18 @@ SOLVEFORCE is a leading provider of telecommunications and IT solutions, offerin
 - **Business Solutions**: UCaaS, contact centers, and collaboration tools
 - **Enterprise Support**: 24/7 technical support and account management
 
+### 🇺🇸 Nationwide Coverage
+
+SOLVEFORCE serves all 50 states with specialized expertise for each region:
+
+- **🤠 Texas**: Energy sector, aerospace, and tech corridors
+- **🌴 California**: Silicon Valley innovation, Hollywood entertainment, biotech
+- **🌊 Florida**: Hurricane-resistant networks, international gateway, tourism
+- **🗽 New York**: Financial services, real estate tech, media infrastructure
+- **🏔️ Alaska**: Extreme weather solutions, satellite networks, oil & gas
+
+**[Explore All States →](./states/index.md)** to find region-specific services and local expertise.
+
 ## Who This Documentation Is For
 
 This documentation is designed for:
@@ -50,6 +62,7 @@ Need help? We offer multiple support channels:
 
 ## Quick Links
 
+- [🇺🇸 State Coverage](./states/index.md)
 - [Services Overview](./services/telecommunications.md)
 - [API Documentation](./api/overview.md)
 - [Troubleshooting](./troubleshooting/common-issues.md)
