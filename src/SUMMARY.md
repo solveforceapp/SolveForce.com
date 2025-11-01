@@ -199,7 +199,23 @@
 
 ---
 
-# XIV. 📋 Appendix
+# XV. 💻 Technology Services
+
+- [Technology Overview](./technology/index.md)
+- [I. Connectivity & Telecom](./technology/connectivity/index.md)
+- [II. Networks & Data Centers](./technology/networks/index.md)
+- [III. Cloud & Data Services](./technology/cloud/index.md)
+- [IV. Security & Compliance](./technology/security/index.md)
+- [V. Collaboration & Communication](./technology/collaboration/index.md)
+- [VI. Devices & Monitoring](./technology/devices/index.md)
+- [VII. AI, IoT & Emerging](./technology/ai-iot/index.md)
+- [VIII. Managed IT & FinOps/TEM](./technology/managed-it/index.md)
+- [IX. Field & Physical](./technology/field/index.md)
+- [X. Operations & Monitoring](./technology/operations/index.md)
+
+---
+
+# XVI. 📋 Appendix
 
 - [Glossary](./appendix/glossary.md)
 - [License](./appendix/license.md)
