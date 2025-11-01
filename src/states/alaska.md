@@ -278,29 +278,47 @@ Alaska-based support teams provide round-the-clock monitoring and assistance.
 
 ---
 
+## 🌐 Fiber Availability in Alaska
+
+### 🔍 **Check Fiber Availability**
+
+Enter your Alaska ZIP code to see available fiber internet options:
+
+**Major Fiber-Served Areas:**
+- **Anchorage**: 75% fiber coverage with business and residential focus
+- **Fairbanks**: 65% coverage with university and military emphasis  
+- **Juneau**: 70% coverage with government and tourism priority
+- **Mat-Su Valley**: 60% coverage with suburban development
+- **Kenai Peninsula**: 45% coverage with oil industry support
+
+**Expanding Service Areas:**
+- Wasilla: Growing suburban connectivity and business development
+- Palmer: Agricultural and suburban expansion
+- Soldotna: Kenai Peninsula regional hub
+- Homer: Tourism and fishing industry support
+
+### 📊 **Speed Options Available:**
+- 📈 **Small Business**: 100 Mbps - 1 Gbps
+- 🏢 **Medium Enterprise**: 1 Gbps - 5 Gbps  
+- ⛽ **Oil & Gas Operations**: 5 Gbps - 10 Gbps
+- 🛰️ **Satellite Solutions**: Custom high-speed satellite connectivity
+
+---
+
 ## 📞 Contact Our Alaska Team
 
-### 🏢 Regional Offices
+### 📧 Contact Information
 
-**Anchorage Office**
-- **Address**: 1029 West 3rd Avenue, Anchorage, AK 99501
-- **Phone**: (907) 555-SOLVE
-- **Specialties**: Oil & Gas, Military, Transportation
-
-**Fairbanks Office**
-- **Address**: 101 Cushman Street, Fairbanks, AK 99701
-- **Phone**: (907) 555-SOLVE
-- **Specialties**: Military, University, Mining, Tourism
-
-**Juneau Office**
-- **Address**: 9085 Glacier Highway, Juneau, AK 99801
-- **Phone**: (907) 555-SOLVE
-- **Specialties**: Government, Tourism, Fishing
-
-### 📧 **Statewide Contact**
-- **Main**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: alaska@solveforce.com
-- **Emergency**: 24/7 satellite support hotline
+- **Local NPA-NXX Coverage**:
+  - Anchorage: 907-xxx
+  - Fairbanks: 907-xxx
+  - Juneau: 907-xxx
+  - All Alaska: 907-xxx (statewide area code)
+- **Specialized Teams**: Oil & gas, military, transportation, fishing, tourism
+- **Satellite Support**: Comprehensive satellite communication solutions
+- **Emergency Support**: 24/7/365 technical assistance and satellite hotline
 
 ---
 

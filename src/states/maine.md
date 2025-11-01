@@ -198,7 +198,7 @@ Maine's economy is driven by maritime industries, tourism, forest products, agri
 
 ### Check Fiber Internet Availability in Maine
 
-**Enter your Maine address to check fiber availability:**
+Enter your Maine ZIP code to see available fiber internet options:
 
 - **Portland Metro**: Good fiber coverage in business districts and tech corridors
 - **Bangor Area**: Healthcare and education priority coverage

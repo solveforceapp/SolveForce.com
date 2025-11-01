@@ -198,7 +198,7 @@ Illinois's economy is anchored by finance, manufacturing, agriculture, transport
 
 ### Check Fiber Internet Availability in Illinois
 
-**Enter your Illinois address to check fiber availability:**
+Enter your Illinois ZIP code to see available fiber internet options:
 
 - **Chicago Metro**: Excellent fiber coverage throughout metro area
 - **Loop/Financial District**: Premium ultra-low latency networks

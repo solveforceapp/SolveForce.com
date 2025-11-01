@@ -198,7 +198,7 @@ Iowa's economy is driven by agriculture, insurance, renewable energy, and manufa
 
 ### Check Fiber Internet Availability in Iowa
 
-**Enter your Iowa address to check fiber availability:**
+Enter your Iowa ZIP code to see available fiber internet options:
 
 - **Des Moines Metro**: Good fiber coverage in business districts
 - **Cedar Rapids**: Manufacturing and healthcare priority coverage

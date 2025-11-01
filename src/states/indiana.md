@@ -198,7 +198,7 @@ Indiana's economy is powered by manufacturing, agriculture, motorsports, healthc
 
 ### Check Fiber Internet Availability in Indiana
 
-**Enter your Indiana address to check fiber availability:**
+Enter your Indiana ZIP code to see available fiber internet options:
 
 - **Indianapolis Metro**: Good fiber coverage throughout metro area
 - **Fort Wayne**: Growing manufacturing and healthcare facility coverage

@@ -198,7 +198,7 @@ Idaho's economy is driven by technology, agriculture, mining, forestry, and manu
 
 ### Check Fiber Internet Availability in Idaho
 
-**Enter your Idaho address to check fiber availability:**
+Enter your Idaho ZIP code to see available fiber internet options:
 
 - **Boise Metro**: Good fiber coverage in business districts and suburbs
 - **Coeur d'Alene**: Growing fiber infrastructure with tech and tourism focus

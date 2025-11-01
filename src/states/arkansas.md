@@ -198,7 +198,7 @@ Arkansas's economy is driven by agriculture, retail, manufacturing, and transpor
 
 ### Check Fiber Internet Availability in Arkansas
 
-**Enter your Arkansas address to check fiber availability:**
+Enter your Arkansas ZIP code to see available fiber internet options:
 
 - **Little Rock Metro**: Good fiber coverage in business districts and suburbs
 - **Northwest Arkansas**: Excellent coverage in Bentonville/Fayetteville corridor

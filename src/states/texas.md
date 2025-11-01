@@ -264,34 +264,46 @@ Local support teams provide round-the-clock assistance and monitoring.
 
 ---
 
+## 🌐 Fiber Availability in Texas
+
+### 🔍 **Check Fiber Availability**
+
+Enter your Texas ZIP code to see available fiber internet options:
+
+**Major Fiber-Served Areas:**
+- **Houston Metro**: 90% fiber coverage with energy and medical center focus
+- **Dallas-Fort Worth**: 88% coverage with technology and finance emphasis
+- **Austin Metro**: 92% coverage with technology corridor priority
+- **San Antonio**: 85% coverage with military and healthcare support
+- **El Paso**: 75% coverage with border trade and manufacturing
+
+**Expanding Service Areas:**
+- Plano: Technology corridor expansion and corporate headquarters
+- The Woodlands: Energy sector and residential development
+- Round Rock: Austin metro technology expansion
+- Sugar Land: Energy and healthcare business growth
+
+### 📊 **Speed Options Available:**
+- 📈 **Small Business**: 100 Mbps - 1 Gbps
+- 🏢 **Medium Enterprise**: 1 Gbps - 5 Gbps  
+- ⛽ **Energy Operations**: 5 Gbps - 10 Gbps
+- 🏥 **Medical Centers**: Custom high-capacity solutions
+
+---
+
 ## 📞 Contact Our Texas Team
 
-### 🏢 Regional Offices
+### 📧 Contact Information
 
-**Houston Office**
-- **Address**: 1000 Louisiana Street, Houston, TX 77002
-- **Phone**: (713) 555-SOLVE
-- **Specialties**: Energy, Petrochemicals, International Trade
-
-**Dallas Office**
-- **Address**: 2000 Ross Avenue, Dallas, TX 75201
-- **Phone**: (214) 555-SOLVE
-- **Specialties**: Finance, Transportation, Corporate IT
-
-**Austin Office**
-- **Address**: 300 Colorado Street, Austin, TX 78701
-- **Phone**: (512) 555-SOLVE
-- **Specialties**: Technology, Government, Education
-
-**San Antonio Office**
-- **Address**: 100 Military Plaza, San Antonio, TX 78205
-- **Phone**: (210) 555-SOLVE
-- **Specialties**: Military, Healthcare, Manufacturing
-
-### 📧 **Statewide Contact**
-- **Main**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: texas@solveforce.com
-- **Emergency**: 24/7 support available
+- **Local NPA-NXX Coverage**:
+  - Houston Metro: 713-xxx, 281-xxx, 832-xxx
+  - Dallas-Fort Worth: 214-xxx, 469-xxx, 972-xxx, 817-xxx
+  - Austin Metro: 512-xxx, 737-xxx
+  - San Antonio: 210-xxx, 726-xxx
+- **Specialized Teams**: Energy, aerospace, technology, healthcare, agriculture
+- **Emergency Support**: 24/7/365 technical assistance
 
 ---
 

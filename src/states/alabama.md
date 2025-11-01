@@ -198,7 +198,7 @@ Alabama's economy is anchored by automotive manufacturing, aerospace, steel prod
 
 ### Check Fiber Internet Availability in Alabama
 
-**Enter your Alabama address to check fiber availability:**
+Enter your Alabama ZIP code to see available fiber internet options:
 
 - **Birmingham Metro**: Extensive fiber coverage in downtown and suburbs
 - **Montgomery Area**: Growing fiber infrastructure, government priority areas

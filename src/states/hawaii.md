@@ -198,7 +198,7 @@ Hawaii's economy is driven by tourism, military operations, agriculture, and tec
 
 ### Check Fiber Internet Availability in Hawaii
 
-**Enter your Hawaii address to check fiber availability:**
+Enter your Hawaii ZIP code to see available fiber internet options:
 
 - **Oahu**: Good fiber coverage in Honolulu and business districts
 - **Maui**: Growing fiber infrastructure with resort priority

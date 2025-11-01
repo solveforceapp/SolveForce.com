@@ -198,7 +198,7 @@ Louisiana's economy is powered by oil & gas production, petrochemicals, agricult
 
 ### Check Fiber Internet Availability in Louisiana
 
-**Enter your Louisiana address to check fiber availability:**
+Enter your Louisiana ZIP code to see available fiber internet options:
 
 - **New Orleans Metro**: Good fiber coverage in business districts and industrial areas
 - **Baton Rouge**: Strong coverage for government, university, and petrochemical facilities

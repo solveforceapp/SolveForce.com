@@ -179,7 +179,7 @@ Delaware's economy is driven by financial services, chemical manufacturing, agri
 
 ### Check Fiber Internet Availability in Delaware
 
-**Enter your Delaware address to check fiber availability:**
+Enter your Delaware ZIP code to see available fiber internet options:
 
 - **Wilmington Metro**: Excellent fiber coverage for financial district
 - **Dover Area**: Good coverage for government and business districts

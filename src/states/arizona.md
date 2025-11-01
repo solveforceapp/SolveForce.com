@@ -190,7 +190,7 @@ Arizona's economy thrives on technology, healthcare, aerospace, mining, and tour
 
 ### Check Fiber Internet Availability in Arizona
 
-**Enter your Arizona address to check fiber availability:**
+Enter your Arizona ZIP code to see available fiber internet options:
 
 - **Phoenix Metro**: Extensive fiber coverage in business districts and suburbs
 - **Tucson Area**: Strong coverage near university and aerospace facilities

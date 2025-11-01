@@ -198,7 +198,7 @@ Kentucky's economy is driven by automotive manufacturing, healthcare, agricultur
 
 ### Check Fiber Internet Availability in Kentucky
 
-**Enter your Kentucky address to check fiber availability:**
+Enter your Kentucky ZIP code to see available fiber internet options:
 
 - **Louisville Metro**: Good fiber coverage in business and industrial areas
 - **Lexington**: Strong coverage for healthcare and university areas

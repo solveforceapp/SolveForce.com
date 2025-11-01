@@ -198,7 +198,7 @@ Colorado's economy is powered by technology, aerospace, energy, tourism, and can
 
 ### Check Fiber Internet Availability in Colorado
 
-**Enter your Colorado address to check fiber availability:**
+Enter your Colorado ZIP code to see available fiber internet options:
 
 - **Denver Metro**: Excellent fiber coverage in business districts and suburbs
 - **Boulder Area**: High-speed research and tech corridor connectivity

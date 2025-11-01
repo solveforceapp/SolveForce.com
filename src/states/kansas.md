@@ -192,7 +192,7 @@ Kansas's economy is driven by agriculture, aviation manufacturing, energy produc
 
 ### Check Fiber Internet Availability in Kansas
 
-**Enter your Kansas address to check fiber availability:**
+Enter your Kansas ZIP code to see available fiber internet options:
 
 - **Wichita Metro**: Good fiber coverage in industrial and business areas
 - **Kansas City**: Strong coverage for manufacturing and logistics

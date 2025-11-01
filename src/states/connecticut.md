@@ -192,7 +192,7 @@ Connecticut's economy is anchored by financial services, insurance, aerospace, p
 
 ### Check Fiber Internet Availability in Connecticut
 
-**Enter your Connecticut address to check fiber availability:**
+Enter your Connecticut ZIP code to see available fiber internet options:
 
 - **Fairfield County**: Excellent fiber coverage for financial services
 - **Hartford Area**: Strong coverage for insurance and government

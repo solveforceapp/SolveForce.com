@@ -198,7 +198,7 @@ Georgia's economy is powered by technology, logistics, agriculture, film product
 
 ### Check Fiber Internet Availability in Georgia
 
-**Enter your Georgia address to check fiber availability:**
+Enter your Georgia ZIP code to see available fiber internet options:
 
 - **Atlanta Metro**: Excellent fiber coverage throughout metro area
 - **Savannah**: Strong coverage for port and business districts

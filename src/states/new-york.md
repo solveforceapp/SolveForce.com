@@ -294,34 +294,50 @@ White-glove support for mission-critical operations.
 
 ---
 
+## 🌐 Fiber Availability in New York
+
+### 🔍 **Check Fiber Availability**
+
+Enter your New York ZIP code to see available fiber internet options:
+
+**Major Fiber-Served Areas:**
+- **Manhattan**: 98% fiber coverage with financial and technology focus
+- **Brooklyn**: 92% coverage with tech startups and business emphasis
+- **Queens**: 88% coverage with logistics and manufacturing priority
+- **Bronx**: 85% coverage with healthcare and education support
+- **Staten Island**: 80% coverage with port operations and residential
+
+**Expanding Service Areas:**
+- Long Island: Suburban business and technology corridor expansion
+- Westchester: Corporate headquarters and data center growth
+- Albany: State government and education technology development
+- Rochester: Healthcare and technology industry support
+
+### 📊 **Speed Options Available:**
+- 📈 **Small Business**: 100 Mbps - 1 Gbps
+- 🏢 **Medium Enterprise**: 1 Gbps - 5 Gbps  
+- 💰 **Financial Services**: 5 Gbps - 10 Gbps
+- 🏗️ **Real Estate/PropTech**: Custom ultra-low latency solutions
+
+---
+
 ## 📞 Contact Our New York Team
 
-### 🏢 Regional Offices
+### 📧 Contact Information
 
-**Manhattan Financial District**
-- **Address**: 60 Wall Street, New York, NY 10005
-- **Phone**: (212) 555-SOLVE
-- **Specialties**: Financial Services, Trading, Banking
-
-**Midtown Technology Center**
-- **Address**: 1540 Broadway, New York, NY 10036
-- **Phone**: (646) 555-SOLVE
-- **Specialties**: Media, Technology, Real Estate
-
-**Albany Government Center**
-- **Address**: 90 State Street, Albany, NY 12207
-- **Phone**: (518) 555-SOLVE
-- **Specialties**: Government, Education, Tech Valley
-
-**Buffalo Regional Office**
-- **Address**: 200 Delaware Avenue, Buffalo, NY 14202
-- **Phone**: (716) 555-SOLVE
-- **Specialties**: Manufacturing, Healthcare, Cross-Border
-
-### 📧 **Statewide Contact**
-- **Main**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: newyork@solveforce.com
-- **Priority Support**: Premium 24/7 assistance
+- **Local NPA-NXX Coverage**:
+  - Manhattan: 212-xxx, 646-xxx, 332-xxx
+  - Brooklyn/Queens: 718-xxx, 347-xxx, 929-xxx
+  - Bronx/Staten Island: 718-xxx, 347-xxx
+  - Albany: 518-xxx
+  - Buffalo: 716-xxx
+  - Syracuse: 315-xxx
+  - Rochester: 585-xxx
+- **Specialized Teams**: Financial services, media, technology, government
+- **Priority Support**: Ultra-low latency trading infrastructure
+- **Emergency Support**: 24/7/365 technical assistance
 
 ---
 
