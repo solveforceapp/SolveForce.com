@@ -1,7 +1,19 @@
 # Summary
 
 [Introduction](./introduction.md)
+[🏠 SolveForce Home](./index.md)
 [📋 Complete Site Directory](./sitemap.md)
+
+---
+
+# 🧩 The Five Pillars
+
+- [🌐 Connectivity](./pillars/connectivity.md)
+- [📞 Phone & Voice](./pillars/phone.md)
+- [☁️ Cloud](./pillars/cloud.md)
+- [🔒 Cybersecurity](./pillars/security.md)
+- [🤖 SolveForce AI](./pillars/ai.md)
+- [🖧 Networks & Data Centers](./pillars/networks.md)
 
 ---
 
