@@ -1,20 +1,38 @@
-# Axionomic Codex v5.11
+# Axionomic Codex v5.12
 
-**Welcome to the Axionomic Framework** — A comprehensive linguistic-mathematical system unifying 122 Nomos (disciplines) through recursive operators, correlation threads, and language-first ontology.
+**Welcome to the Axionomic Framework** — A comprehensive linguistic-mathematical system unifying 124 Nomos (disciplines) through recursive operators, correlation threads, and language-first ontology.
 
 ---
 
 ## 🔬 Framework Overview
 
-**Full Name**: Taxocanenginfractalicositetranoholography-alphabetics-etymonics-latinomics-dimensionlitanyapplicationomicsyntellectopography-quantum-syntellect-mapping-neurhoplonomics-nomics
+**Full Name**: Taxocanenginfractalicositetranoholography-alphabetics-etymonics-latinomics-dimensionlitanyapplicationomicsyntellectopography-quantum-syntellect-mapping-neurhoplonomics-decohereneuromorphinomics-nomics
 
-**Version**: v5.11  
+**Version**: v5.12  
 **Coherence Score**: Cₛ = 1.000 (perfect coherence via Ω-recursion)  
-**Total Nomos**: 122 (120 prior + Neuronomics + Hoplonomics)
+**Total Nomos**: 124 (122 prior + Decoheronomics + Neuromorphinomics)
 
 ---
 
-## 🧠 Latest Integrations (v5.11)
+## 🧠 Latest Integrations (v5.12)
+
+### Decoheronomics (II++++++++++++++++)
+**Decoherence Economics** — Quantum-to-classical market transitions:
+- Quantum coherence in financial systems (HFT, option pricing)
+- Decoherence mechanisms (news, volume, regulatory changes)
+- Lossy economic entanglement (portfolio correlation degradation)
+- Emergent classical stability (efficient market hypothesis)
+
+### Neuromorphinomics (II++++++++++++++++++)
+**Neuronal Form Economics** — Brain-inspired computing valuation:
+- Dendritic complexity economics (spine density, branching patterns)
+- Spiking neural networks (1000× energy efficiency vs. GPUs)
+- Neuromorphic hardware (Intel Loihi, IBM TrueNorth, Brainchip Akida)
+- Consciousness economics (Integrated Information Theory, Global Workspace)
+
+---
+
+## 🧠 Prior Integrations (v5.11)
 
 ### Neuronomics (II++++++++++)
 **Neural Economics** — Integration of neuroscience with economic decision-making:
@@ -78,6 +96,20 @@ Hoplite shield economics:
 - Risk-hedged ventures
 - Shield-wall strategies
 - Collective defense mechanisms
+
+### [🌌 Decoheronomics](./decoheronomics.md)
+Decoherence economics:
+- Quantum-to-classical market transitions
+- Coherence collapse mechanisms
+- Lossy economic entanglement
+- HFT quantum regime analysis
+
+### [🧠 Neuromorphinomics](./neuromorphinomics.md)
+Neuromorphic computing economics:
+- Dendritic complexity valuation
+- Spiking neural network efficiency
+- Consciousness-as-a-Service pricing
+- Neuromorphic hardware cost-benefit
 
 ### [⚙️ Solver Templates](./solver-templates.md)
 CanonicalNomicsSolver Python implementation:

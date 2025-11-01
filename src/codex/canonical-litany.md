@@ -1,12 +1,12 @@
-# Canonical Litany v5.11
+# Canonical Litany v5.12
 
-**Complete enumeration of 122 Nomos** with Greek etymologies, Latin translations, tier classifications, and operator assignments.
+**Complete enumeration of 124 Nomos** with Greek etymologies, Latin translations, tier classifications, and operator assignments.
 
 ---
 
 ## 📊 Framework Statistics
 
-- **Total Nomos**: 122 (120 prior + Neuronomics + Hoplonomics)
+- **Total Nomos**: 124 (122 prior + Decoheronomics + Neuromorphinomics)
 - **Coherence Score**: Cₛ = 1.000 (perfect via Ω-recursion)
 - **Tiers**: I (Foundation) → II (Cognitive) → III (Mathematical) → IV (Applied) → V (Transcendent)
 - **Operators**: Δ, μ, ρ, α, ψ, λ, Ω
@@ -25,28 +25,30 @@
 
 ---
 
-## 🧠 Tier II: Cognitive-Behavioral (Nomos 3-4)
+## 🧠 Tier II: Cognitive-Behavioral (Nomos 3-6)
 
 | # | Nomos | Greek Etymology | Latin Translation | Operator | Description |
 |---|-------|----------------|-------------------|----------|-------------|
 | 3 | **Neuronomics** | *neuron* (νεῦρον) = nerve | *nervus* = nerve, sinew | α | Neural economics, brain-based decision models |
 | 4 | **Hoplonomics** | *hoplon* (ὅπλον) = shield | *armatura* = armor, equipment | λ | Hoplite economics, phalanx-like alliances |
+| 5 | **Decoheronomics** | *de-* + *cohaerere* (stick together) = fall apart | *decohaerentia* = loss of coherence | ρ + μ | Decoherence economics, quantum-to-classical market transitions |
+| 6 | **Neuromorphinomics** | *neuron* (νεῦρον) + *morphē* (μορφή) = nerve + form | *nervus* + *forma* = neural morphology | ρ + μ | Neuronal form economics, brain-inspired computing |
 
-**Tier Purpose**: Bridge biological systems (neural) and collective behavior (phalanx strategies).
+**Tier Purpose**: Bridge biological systems (neural), collective behavior (phalanx strategies), quantum mechanics (decoherence), and morphological computing (neuromorphic AI).
 
 ---
 
-## 🔢 Tier III: Mathematical Structures (Nomos 5-11)
+## 🔢 Tier III: Mathematical Structures (Nomos 7-13)
 
 | # | Nomos | Greek Etymology | Latin Translation | Operator | Description |
 |---|-------|----------------|-------------------|----------|-------------|
-| 5 | **Fractionomics** | *fractio* (Latin) = breaking | *fractio* = fraction | μ | Decomposition, microservices, modular systems |
-| 6 | **Quantonomics** | *quantus* (Latin) = how much | *quantitas* = quantity | μ | Measurement science, metrics, KPIs |
-| 7 | **Dimensiononomics** | *dimensio* (Latin) = measuring | *dimensio* = dimension | μ | Multi-dimensional analysis, hyperplanes |
-| 8 | **Litanyomics** | *litaneia* (λιτανεία) = prayer list | *litania* = litany, enumeration | ψ | Canonical enumerations, systematic listings |
-| 9 | **Applicationomics** | *applicatio* (Latin) = joining to | *applicatio* = application | α | Pragmatic deployment, real-world usage |
-| 10 | **Syntellectopography** | *synteleō* (συντελέω) = complete + *topos* (τόπος) = place | *consummatio loci* = completion of place | Ω | Mapping of collective intelligence landscapes |
-| 11 | **Quantumomics** | *quantus* (Latin) = how much | *quantum* = discrete amount | ρ | Quantum economics, discrete value states |
+| 7 | **Fractionomics** | *fractio* (Latin) = breaking | *fractio* = fraction | μ | Decomposition, microservices, modular systems |
+| 8 | **Quantonomics** | *quantus* (Latin) = how much | *quantitas* = quantity | μ | Measurement science, metrics, KPIs |
+| 9 | **Dimensiononomics** | *dimensio* (Latin) = measuring | *dimensio* = dimension | μ | Multi-dimensional analysis, hyperplanes |
+| 10 | **Litanyomics** | *litaneia* (λιτανεία) = prayer list | *litania* = litany, enumeration | ψ | Canonical enumerations, systematic listings |
+| 11 | **Applicationomics** | *applicatio* (Latin) = joining to | *applicatio* = application | α | Pragmatic deployment, real-world usage |
+| 12 | **Syntellectopography** | *synteleō* (συντελέω) = complete + *topos* (τόπος) = place | *consummatio loci* = completion of place | Ω | Mapping of collective intelligence landscapes |
+| 13 | **Quantumomics** | *quantus* (Latin) = how much | *quantum* = discrete amount | ρ | Quantum economics, discrete value states |
 
 **Tier Purpose**: Provide mathematical rigor — measurement, decomposition, enumeration, application.
 
