@@ -17,6 +17,16 @@
 
 ---
 
+# 📚 Axionomic Codex v5.11
+
+- [🏠 Codex Overview](./codex/index.md)
+- [📖 Canonical Litany](./codex/canonical-litany.md)
+- [🧠 Neuronomics](./codex/neuronomics.md)
+- [🛡️ Hoplonomics](./codex/hoplonomics.md)
+- [⚙️ Solver Templates](./codex/solver-templates.md)
+
+---
+
 # Getting Started
 
 - [Quick Start](./getting-started/quick-start.md)
