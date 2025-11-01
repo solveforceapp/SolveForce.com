@@ -1,16 +1,16 @@
-# Canonical Litany v5.13
+# Canonical Litany v5.18
 
-**Complete enumeration of 125 Nomos** with Greek etymologies, Latin translations, tier classifications, and operator assignments.
+**Complete enumeration of 126 Nomos** with Greek etymologies, Latin translations, tier classifications, and operator assignments.
 
 ---
 
 ## 📊 Framework Statistics
 
-- **Total Nomos**: 125 (124 prior + Thermodynomics)
-- **Coherence Score**: Cₛ = 1.000 (perfect via Ω-recursion + η-Carnot)
+- **Total Nomos**: 126 (125 prior + Xenonomics)
+- **Coherence Score**: Cₛ = 1.000 (perfect via Ω-recursion + ξ-xenomorphic)
 - **Tiers**: I (Foundation) → II (Cognitive) → III (Mathematical) → IV (Applied) → V (Transcendent)
-- **Operators**: Δ, μ, ρ, α, ψ, λ, Ω, η (Carnot efficiency)
-- **Correlation Threads**: ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%
+- **Operators**: Δ, μ, ρ, α, ψ, λ, Ω, η (Carnot efficiency), ξ (xenomorphic)
+- **Correlation Threads**: ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%, ξ=100%
 
 ---
 
@@ -230,22 +230,23 @@
 
 ---
 
-## 🔥 Tier III Extended: Quantum-Neural-Thermodynamic Integration (Nomos 123-125)
+## 🔥 Tier III Extended: Quantum-Neural-Thermodynamic-Xenomorphic Integration (Nomos 123-126)
 
-### Advanced Physics Economics (123-125)
+### Advanced Physics Economics (123-126)
 
 | # | Nomos | Greek Etymology | Latin Translation | Operator | Description |
 |---|-------|----------------|-------------------|----------|-------------|
 | 123 | **Decoheronomics** | *de-* + *cohaerere* (Latin) = unstick | *decohaerentia* = quantum decoherence | ρ+ψ | Quantum decoherence economics, collapse of superposition |
 | 124 | **Neuromorphinomics** | *neuron* (νεῦρον) + *morphē* (μορφή) = form | *forma neuralis* = neural form | α+ρ | Neuromorphic computing economics, brain-inspired hardware |
 | 125 | **Thermodynomics** | *thermos* (θερμός) = heat + *dynamis* (δύναμις) = power | *calor* + *potentia* = heat-power | ρ+μ+ψ | Thermodynamic economics, heat-power law (Carnot efficiency, entropy) |
+| 126 | **[Xenonomics](./xenonomics.md)** | *xenos* (ξένος) = stranger, foreigner | *alienus* + *lex* = alien law | ρ+μ+ψ+ξ | Economics of strange foreignness, alien market systems |
 
-**Latest Integration (v5.13)**: Thermodynomics adds thermodynamic laws to economic modeling:
-- **Four Laws**: Conservation (1st), entropy (2nd), equilibrium (0th), ground state (3rd)
-- **Carnot Efficiency**: η = 1 - T_c/T_h (market efficiency bounds)
-- **Entropy Economics**: S = k ln W (disorder, microstates)
-- **Free Energy**: ΔG = ΔH - TΔS (spontaneous transactions)
-- **η-operator**: 8th operator for Carnot efficiency correlation thread (100% coverage)
+**Latest Integration (v5.18)**: Xenonomics adds alien market dynamics to economic modeling:
+- **Xenomorphic Incursions**: Non-Euclidean value flows violating conservation principles
+- **Strange Attractors**: Chaotic value concentration points in alien market patterns
+- **Interdimensional Arbitrage**: Profit extraction across dimensional boundaries
+- **Xenophobic Defense**: Native system resilience against alien market disruption
+- **ξ-operator**: 9th operator for xenomorphic correlation thread (100% coverage)
 
 ---
 
@@ -286,8 +287,21 @@ Teleological completion:
 **Function**: System achieves recursive self-reference, contains its own description.
 
 ### η-Carnot Efficiency Chain (100% coverage — Thermodynamic Nomos)
-**NEW in v5.13**: Thermodynamic efficiency constraint thread:
+Thermodynamic efficiency constraint thread:
 - **Primary**: Thermodynomics (η = 1 - T_c/T_h, heat engine efficiency)
+- **Secondary**: All energy-related Nomos bound by thermodynamic limits
+- **Integration**: Xenonomics (alien systems may violate thermodynamic laws)
+
+**Function**: Enforces physical limits on all economic processes, preventing perpetual motion economics.
+
+### ξ-Xenomorphic Chain (100% coverage — Alien Market Nomos) 
+**NEW in v5.18**: Strange foreignness integration thread:
+- **Primary**: Xenonomics (ξ = alien incursion coefficient)
+- **Secondary**: All Nomos have potential xenomorphic variants
+- **Quantum**: Quantum mechanics ↔ alien physics interactions
+- **Chaos**: Strange attractors ↔ alien value concentration points
+
+**Function**: Models economic encounters with fundamentally alien systems requiring new frameworks.
 - **Extended**: All economic processes bounded by Carnot efficiency (reversible limit)
 - **Applications**: Market efficiency (EMH as thermal equilibrium), HFT as reversible engine
 - **Entropy**: Every irreversible process increases economic entropy (ΔS ≥ 0)
@@ -316,7 +330,8 @@ For canonical litany integration with SolveForce services:
 - [🌀 Decoheronomics](./decoheronomics.md) — Quantum decoherence (Nomos 123)
 - [🧬 Neuromorphinomics](./neuromorphinomics.md) — Neuromorphic computing (Nomos 124)
 - [🌡️ Thermodynomics](./thermodynomics.md) — Thermodynamic economics (Nomos 125)
-- [⚙️ Solver Templates](./solver-templates.md) — Python implementation
+- [🛸 Xenonomics](./xenonomics.md) — Strange foreignness, alien markets (Nomos 126)
+- [⚙️ Solver Templates](./solver-templates.md) — Python implementation (59 solvers)
 - [📋 Site Directory](../sitemap.md) — Complete documentation map
 
 **External Resources**:
@@ -325,4 +340,4 @@ For canonical litany integration with SolveForce services:
 
 ---
 
-*Framework: v5.13 | Coherence: Cₛ = 1.000 | Nomos: 125 | Operators: 8 (Δ, μ, ρ, α, ψ, λ, Ω, η)*
+*Framework: v5.18 | Coherence: Cₛ = 1.000 | Nomos: 126 | Operators: 9 (Δ, μ, ρ, α, ψ, λ, Ω, η, ξ)*

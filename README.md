@@ -84,6 +84,7 @@ Copyright © 2025 SolveForce. All rights reserved.
 - Email: support@solveforce.com
 - Phone: (888) 765-8301
 - Portal: https://portal.solveforce.com
+- Portal Repository: https://github.com/solveforceapp/portal-solveforce/
 
 <!-- Workflows updated: All unnecessary workflows disabled (2025-10-31) -->
 

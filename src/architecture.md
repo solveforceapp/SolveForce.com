@@ -87,7 +87,9 @@ Both sites maintain cross-references:
 ## 🔗 Quick Links
 
 - [🌐 Portal Site](https://portal.solveforce.com) — Modern landing page
-- [📚 Documentation](https://solveforceapp.github.io/SOLVEFORCE.COM/) — Technical guides
+- [� Portal Repository](https://github.com/solveforceapp/portal-solveforce/) — Portal source code
+- [�📚 Documentation](https://solveforceapp.github.io/SOLVEFORCE.COM/) — Technical guides
+- [📂 Documentation Repository](https://github.com/solveforceapp/SOLVEFORCE.COM/) — Documentation source code
 - [🛸 Xenonomics](codex/xenonomics.md) — Latest framework addition (v5.18)
 - [📋 Site Directory](sitemap.md) — Complete page index
 

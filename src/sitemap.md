@@ -142,31 +142,34 @@ SolveForce's comprehensive service framework.
 
 ---
 
-## 📚 Axionomic Codex v5.13
+## 📚 Axionomic Codex v5.18
 
-Comprehensive linguistic-mathematical framework integrating 125 Nomos (economic disciplines).
+Comprehensive linguistic-mathematical framework integrating 126 Nomos (economic disciplines).
 
 ### Core Framework
-- [🏠 Codex Overview](codex/index.md) - Framework introduction (125 Nomos, 8 operators, Cₛ=1.000)
-- [📖 Canonical Litany](codex/canonical-litany.md) - Complete enumeration of all 125 Nomos
-- [⚙️ Solver Templates](codex/solver-templates.md) - Python implementation (58 solvers)
+- [🏠 Codex Overview](codex/index.md) - Framework introduction (126 Nomos, 9 operators, Cₛ=1.000)
+- [📖 Canonical Litany](codex/canonical-litany.md) - Complete enumeration of all 126 Nomos
+- [⚙️ Solver Templates](codex/solver-templates.md) - Python implementation (59 solvers)
 
-### Nomos Integration Pages (v5.11-v5.13)
+### Nomos Integration Pages (v5.11-v5.18)
 - [📝 Terminomics](codex/terminomics.md) - Lexical economics (II+++++++++++++)
 - [🧠 Neuronomics](codex/neuronomics.md) - Neural economics (v5.11, Nomos 3)
 - [🛡️ Hoplonomics](codex/hoplonomics.md) - Hoplite shield economics (v5.11, Nomos 4)
 - [🌀 Decoheronomics](codex/decoheronomics.md) - Quantum decoherence economics (v5.12, Nomos 123)
 - [🧬 Neuromorphinomics](codex/neuromorphinomics.md) - Neuromorphic computing economics (v5.12, Nomos 124)
 - [🌡️ Thermodynomics](codex/thermodynomics.md) - Thermodynamic economics (v5.13, Nomos 125)
+- [🛸 Xenonomics](codex/xenonomics.md) - Strange foreignness, alien markets (v5.18, Nomos 126)
 
 **Framework Statistics**:
-- **Total Nomos**: 125
-- **Operators**: 8 (Δ, μ, ρ, α, ψ, λ, Ω, η)
-- **Correlation Threads**: 5 (ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%)
-- **Coherence**: Cₛ = 1.000 (Ω-Carnot recursion)
-- **Content**: ~58,500 words across 9 codex pages
+- **Total Nomos**: 126
+- **Operators**: 9 (Δ, μ, ρ, α, ψ, λ, Ω, η, ξ)
+- **Correlation Threads**: 6 (ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%, ξ=100%)
+- **Coherence**: Cₛ = 1.000 (Ω-ξ xenomorphic recursion)
+- **Content**: ~62,000 words across 10 codex pages
 
 **External Resources**:
+- [Portal Repository](https://github.com/solveforceapp/portal-solveforce/) - Portal site source code
+- [Portal Live Site](https://portal.solveforce.com) - Modern landing page
 - [Terminomics Repository](https://github.com/solveforceapp/terminomics) - Full GitHub repo
 - [Terminomics Wiki](https://github.com/solveforceapp/terminomics/wiki) - Comprehensive documentation
 
@@ -294,7 +297,7 @@ SOLVEFORCE.COM/
 └── book/                  # Generated output (gitignored)
 ```
 
-**Total Pages**: 74+ documentation pages (65 base + 9 Axionomic Codex)
+**Total Pages**: 75+ documentation pages (65 base + 10 Axionomic Codex)
 
 ---
 

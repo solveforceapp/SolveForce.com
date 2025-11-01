@@ -159,7 +159,7 @@ Ready to align your infrastructure with clarity, security, and speed?
 [Fiber Lookup Tool](tools/fiber-lookup.md) • [Quote Request](contact.md) • [Site Directory](sitemap.md)
 
 **Knowledge System:**  
-[SolveForce Codex](codex/index.md) • [Knowledge Hub](knowledge-hub.md) • [Language of Code](knowledge/language-of-code.md)
+[SolveForce Codex v5.18](codex/index.md) (126 Nomos, 9 operators) • [Portal Site](https://portal.solveforce.com) • [Portal Repository](https://github.com/solveforceapp/portal-solveforce/) • [Knowledge Hub](knowledge-hub.md)
 
 ---
 
