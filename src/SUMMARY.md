@@ -22,11 +22,23 @@
 # 🇺🇸 Coverage Areas
 
 - [🗺️ All 50 States](./states/index.md)
-- [🤠 Texas](./states/texas.md)
-- [🌴 California](./states/california.md)
-- [🌊 Florida](./states/florida.md)
-- [🗽 New York](./states/new-york.md)
+- [🏛️ Alabama](./states/alabama.md)
 - [🏔️ Alaska](./states/alaska.md)
+- [🌵 Arizona](./states/arizona.md)
+- [🌲 Arkansas](./states/arkansas.md)
+- [🌴 California](./states/california.md)
+- [🏔️ Colorado](./states/colorado.md)
+- [🏛️ Connecticut](./states/connecticut.md)
+- [🏛️ Delaware](./states/delaware.md)
+- [🌊 Florida](./states/florida.md)
+- [🍑 Georgia](./states/georgia.md)
+- [🌺 Hawaii](./states/hawaii.md)
+- [🏔️ Idaho](./states/idaho.md)
+- [🏙️ Illinois](./states/illinois.md)
+- [🏁 Indiana](./states/indiana.md)
+- [🌽 Iowa](./states/iowa.md)
+- [🗽 New York](./states/new-york.md)
+- [🤠 Texas](./states/texas.md)
 
 ---
 

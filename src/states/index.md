@@ -98,6 +98,37 @@ SolveForce provides complete telecommunications and IT infrastructure solutions 
 
 ### 🌺 [Hawaii](hawaii.md)
 **Island-wide broadband, satellite links, and telecom infrastructure for tourism and business continuity.**
+- **Major Cities**: Honolulu, Hilo, Kailua-Kona, Kaneohe
+- **Key Industries**: Tourism, Military, Agriculture, Technology, Research
+- **Specialties**: Inter-Island Networks, Military Communications, Resort Infrastructure
+
+---
+
+## I
+
+### 🏔️ [Idaho](idaho.md)
+**Rural broadband, agricultural technology networks, and business connectivity for Boise and statewide.**
+- **Major Cities**: Boise, Coeur d'Alene, Idaho Falls, Nampa, Pocatello
+- **Key Industries**: Technology, Agriculture, Mining, Forestry, Manufacturing
+- **Specialties**: Silicon Slopes West, Agricultural IoT, Remote Mining Networks
+
+### 🏙️ [Illinois](illinois.md)
+**Ultra-high speed fiber, financial trading networks, and enterprise solutions for Chicago and statewide.**
+- **Major Cities**: Chicago, Springfield, Rockford, Peoria, Champaign
+- **Key Industries**: Finance, Manufacturing, Agriculture, Transportation, Technology
+- **Specialties**: Financial Trading Infrastructure, Transportation Hub Networks, Manufacturing Solutions
+
+### 🏁 [Indiana](indiana.md)
+**Manufacturing networks, pharmaceutical infrastructure, and motorsports technology for Indianapolis and statewide.**
+- **Major Cities**: Indianapolis, Fort Wayne, Evansville, South Bend, Lafayette
+- **Key Industries**: Manufacturing, Pharmaceuticals, Motorsports, Agriculture, Logistics
+- **Specialties**: Automotive Manufacturing, Racing Technology, Pharmaceutical Networks
+
+### 🌽 [Iowa](iowa.md)
+**Agricultural technology, renewable energy networks, and insurance industry solutions for Des Moines and statewide.**
+- **Major Cities**: Des Moines, Cedar Rapids, Iowa City, Davenport, Ames
+- **Key Industries**: Agriculture, Insurance, Renewable Energy, Manufacturing, Food Processing
+- **Specialties**: Precision Agriculture, Wind Energy Networks, Insurance Industry Infrastructure
 - **Major Cities**: Honolulu, Hilo, Kailua-Kona, Pearl City
 - **Key Industries**: Tourism, Military, Agriculture, Healthcare
 - **Specialties**: Inter-Island Connectivity, Pacific Hub Networks, Tourism Infrastructure
