@@ -9,6 +9,7 @@ Complete navigation index for all documentation pages and resources.
 - [Introduction](introduction.md) - Welcome to SOLVEFORCE
 - [README](README.md) - Repository overview
 - [Security](SECURITY.md) - Security policies and reporting
+- [Fiber Internet Availability](fiber-availability.md) - Check fiber availability in your area
 
 ---
 
@@ -261,6 +262,7 @@ SOLVEFORCE.COM/
 │   ├── SUMMARY.md         # Table of contents
 │   ├── sitemap.md         # This directory page
 │   ├── introduction.md    # Introduction page
+│   ├── fiber-availability.md # Fiber internet availability checker
 │   │
 │   ├── getting-started/   # Getting started guides (3 pages)
 │   │   ├── quick-start.md
@@ -349,7 +351,7 @@ SOLVEFORCE.COM/
 └── book/                  # Generated output (gitignored)
 ```
 
-**Total Pages**: 95+ documentation pages (75 base + 13 industries + 3 providers + 10 Axionomic Codex)
+**Total Pages**: 96+ documentation pages (76 base + 13 industries + 3 providers + 1 fiber availability + 10 Axionomic Codex)
 
 ---
 

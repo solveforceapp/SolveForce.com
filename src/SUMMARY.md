@@ -4,6 +4,7 @@
 [🏠 SolveForce Home](./index.md)
 [🏗️ Site Architecture](./architecture.md)
 [📋 Complete Site Directory](./sitemap.md)
+[🌐 Fiber Internet Availability](./fiber-availability.md)
 
 ---
 
