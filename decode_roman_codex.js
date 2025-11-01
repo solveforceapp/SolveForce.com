@@ -2,7 +2,7 @@ const fs = require('fs');
 const path = require('path');
 
 const inputFile = path.join(__dirname, 'roman_codex_base64.txt');
-const outputFile = path.join(__dirname, 'roman_codex_table.md');
+const outputFile = path.join(__dirname, 'src', 'roman_codex_table.md');
 
 try {
   const base64Data = fs.readFileSync(inputFile, 'utf8').replace(/\s+/g, '');
