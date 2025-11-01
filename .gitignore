@@ -21,3 +21,7 @@ Thumbs.db
 # Build artifacts
 target/
 Cargo.lock
+# Build artifacts
+mdbook.exe
+mdbook.zip
+book/
