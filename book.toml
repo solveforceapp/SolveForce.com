@@ -15,7 +15,6 @@ preferred-dark-theme = "navy"
 git-repository-url = "https://github.com/solveforceapp/SOLVEFORCE.COM"
 edit-url-template = "https://github.com/solveforceapp/SOLVEFORCE.COM/edit/main/{path}"
 site-url = "/SOLVEFORCE.COM/"
-cname = "docs.solveforce.com"
 
 [output.html.fold]
 enable = true
