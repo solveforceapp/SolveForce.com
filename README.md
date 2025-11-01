@@ -82,7 +82,7 @@ Copyright © 2025 SolveForce. All rights reserved.
 ## Support
 
 - Email: support@solveforce.com
-- Phone: 1-888-SOLVEFORCE
+- Phone: (888) 765-8301
 - Portal: https://portal.solveforce.com
 
 <!-- Workflows updated: All unnecessary workflows disabled (2025-10-31) -->
