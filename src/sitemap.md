@@ -22,6 +22,18 @@ Start here to get up and running quickly.
 
 ---
 
+## 📞 Service Providers
+
+Comprehensive directory of telecommunications and technology service providers.
+
+- [Provider Directory](providers/index.md) - Complete directory of 180+ service providers
+- [2talk](providers/2talk.md) - VoIP and business communications provider
+- [8×8](providers/8x8.md) - Unified communications and contact center solutions
+
+**Contact for Provider Selection**: (888) 765-8301 - 24/7 expert consultation
+
+---
+
 ## 🏭 Industries
 
 Specialized solutions for diverse industry sectors.
@@ -255,6 +267,11 @@ SOLVEFORCE.COM/
 │   │   ├── installation.md
 │   │   └── configuration.md
 │   │
+│   ├── providers/         # Service providers (180+ providers)
+│   │   ├── index.md       # Complete provider directory
+│   │   ├── 2talk.md
+│   │   └── 8x8.md
+│   │
 │   ├── industries/        # Industry solutions (13 pages)
 │   │   ├── index.md
 │   │   ├── healthcare.md
@@ -332,7 +349,7 @@ SOLVEFORCE.COM/
 └── book/                  # Generated output (gitignored)
 ```
 
-**Total Pages**: 90+ documentation pages (75 base + 13 industries + 10 Axionomic Codex)
+**Total Pages**: 95+ documentation pages (75 base + 13 industries + 3 providers + 10 Axionomic Codex)
 
 ---
 

@@ -39,6 +39,12 @@
 - [Installation](./getting-started/installation.md)
 - [Configuration](./getting-started/configuration.md)
 
+# 📞 Service Providers
+
+- [Provider Directory](./providers/index.md)
+- [2talk](./providers/2talk.md)
+- [8×8](./providers/8x8.md)
+
 # 🏭 Industries
 
 - [Industry Overview](./industries/index.md)
