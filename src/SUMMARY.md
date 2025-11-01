@@ -8,6 +8,8 @@
 
 ---
 
+# I. 🧩 The Five Pillars
+
 - [🌐 Connectivity](./pillars/connectivity.md)
 - [📞 Phone & Voice](./pillars/phone.md)
 - [☁️ Cloud](./pillars/cloud.md)
@@ -16,6 +18,8 @@
 - [🖧 Networks & Data Centers](./pillars/networks.md)
 
 ---
+
+# II. 🇺🇸 Coverage Areas
 
 - [🗺️ All 50 States](./states/index.md)
 - [🏛️ Alabama](./states/alabama.md)
@@ -71,6 +75,8 @@
 
 ---
 
+# III. 📚 Axionomic Codex v5.18
+
 - [🏠 Codex Overview](./codex/index.md)
 - [📖 Canonical Litany](./codex/canonical-litany.md)
 - [📝 Terminomics](./codex/terminomics.md)
@@ -84,11 +90,15 @@
 
 ---
 
+# IV. 🚀 Getting Started
+
 - [Quick Start](./getting-started/quick-start.md)
 - [Installation](./getting-started/installation.md)
 - [Configuration](./getting-started/configuration.md)
 
 ---
+
+# V. 📞 Service Providers
 
 - [Provider Directory](./providers/index.md)
 - [2talk](./providers/2talk.md)
@@ -96,7 +106,7 @@
 
 ---
 
----
+# VI. 🏭 Industries
 
 - [Industry Overview](./industries/index.md)
 - [🏥 Healthcare](./industries/healthcare.md)
@@ -114,7 +124,7 @@
 
 ---
 
----
+# VII. 🛠️ Services
 
 - [Telecommunications](./services/telecommunications.md)
   - [Voice Services](./services/voice-services.md)
@@ -131,7 +141,7 @@
 
 ---
 
----
+# VIII. 📖 User Guide
 
 - [Account Management](./guide/account-management.md)
 - [Service Portal](./guide/service-portal.md)
@@ -139,6 +149,8 @@
 - [Billing & Payments](./guide/billing-payments.md)
 
 ---
+
+# IX. 🔌 API Reference
 
 - [API Overview](./api/overview.md)
 - [Authentication](./api/authentication.md)
@@ -151,12 +163,16 @@
 
 ---
 
+# X. 🔗 Integration
+
 - [Third-Party Integrations](./integration/third-party.md)
 - [Webhooks](./integration/webhooks.md)
 - [Single Sign-On](./integration/sso.md)
 - [API Keys](./integration/api-keys.md)
 
 ---
+
+# XI. 🛠️ Troubleshooting
 
 - [Common Issues](./troubleshooting/common-issues.md)
 - [Network Diagnostics](./troubleshooting/network-diagnostics.md)
@@ -165,6 +181,8 @@
 
 ---
 
+# XII. 📚 Resources
+
 - [Case Studies](./resources/case-studies.md)
 - [White Papers](./resources/white-papers.md)
 - [Compliance & Security](./resources/compliance.md)
@@ -172,12 +190,16 @@
 
 ---
 
+# XIII. 👨‍💻 Development
+
 - [Contributing](./development/contributing.md)
 - [Code Standards](./development/code-standards.md)
 - [Testing](./development/testing.md)
 - [Deployment](./development/deployment.md)
 
 ---
+
+# XIV. 📋 Appendix
 
 - [Glossary](./appendix/glossary.md)
 - [License](./appendix/license.md)
