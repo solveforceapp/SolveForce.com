@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const file = path.join(__dirname, 'roman_codex_table.md');
+const file = path.join(__dirname, 'src', 'roman_codex_table.md');
 const content = fs.readFileSync(file, 'utf8');
 
 const lines = content.split(/\r?\n/);
