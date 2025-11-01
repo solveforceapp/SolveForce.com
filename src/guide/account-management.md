@@ -2,6 +2,12 @@
 
 Comprehensive guide to managing your SOLVEFORCE account, including user administration, security settings, billing management, and service configuration through our intuitive customer portal.
 
+## 🔗 Quick Links
+
+- **[Cloud Assessment](../services/cloud-services.md)** — Readiness analysis
+- **[Migration Planning](../services/cloud-migration.md)** — Step-by-step guide
+- **[FinOps Calculator](../resources/case-studies.md)** — Cost optimization estimator
+
 ---
 
 ## 🎯 **Account Management Overview**

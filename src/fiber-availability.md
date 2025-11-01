@@ -2,7 +2,10 @@
 
 ## 🌐 Check Fiber Internet Availability in Your Area
 
-Find the best fiber internet providers and plans available at your location. Our comprehensive database includes over 180 fiber providers nationwide, ensuring you get the fastest speeds and best pricing for your business or residential needs.
+Find the best fiber internet providers and plans available at your location. Our
+comprehensive database includes over 180 telecommunications providers nationwide,
+offering fiber and other high-speed internet options, ensuring you get the fastest
+speeds and best pricing for your business or residential needs.
 
 ---
 
