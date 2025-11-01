@@ -37,6 +37,10 @@
 - [🏙️ Illinois](./states/illinois.md)
 - [🏁 Indiana](./states/indiana.md)
 - [🌽 Iowa](./states/iowa.md)
+- [🌾 Kansas](./states/kansas.md)
+- [🐎 Kentucky](./states/kentucky.md)
+- [🦐 Louisiana](./states/louisiana.md)
+- [🦞 Maine](./states/maine.md)
 - [🗽 New York](./states/new-york.md)
 - [🤠 Texas](./states/texas.md)
 

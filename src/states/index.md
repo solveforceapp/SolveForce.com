@@ -129,6 +129,42 @@ SolveForce provides complete telecommunications and IT infrastructure solutions 
 - **Major Cities**: Des Moines, Cedar Rapids, Iowa City, Davenport, Ames
 - **Key Industries**: Agriculture, Insurance, Renewable Energy, Manufacturing, Food Processing
 - **Specialties**: Precision Agriculture, Wind Energy Networks, Insurance Industry Infrastructure
+
+---
+
+## K
+
+### 🌾 [Kansas](kansas.md)
+**Aviation manufacturing, agricultural technology, and energy networks for Wichita and statewide.**
+- **Major Cities**: Wichita, Kansas City, Topeka, Lawrence, Salina
+- **Key Industries**: Aviation, Agriculture, Energy, Food Processing, Manufacturing
+- **Specialties**: Aircraft Manufacturing Networks, Agricultural IoT, Wind Energy Infrastructure
+
+### 🐎 [Kentucky](kentucky.md)
+**Automotive manufacturing, healthcare networks, and bourbon industry solutions for Louisville and statewide.**
+- **Major Cities**: Louisville, Lexington, Northern Kentucky, Bowling Green
+- **Key Industries**: Automotive, Healthcare, Bourbon, Agriculture, Coal Mining, Tourism
+- **Specialties**: Manufacturing Networks, Thoroughbred Industry, Healthcare Systems
+
+---
+
+## L
+
+### 🦐 [Louisiana](louisiana.md)
+**Oil & gas, petrochemical, and maritime industry networks for New Orleans, Baton Rouge, and statewide.**
+- **Major Cities**: New Orleans, Baton Rouge, Lake Charles, Lafayette, Shreveport
+- **Key Industries**: Oil & Gas, Petrochemicals, Maritime, Agriculture, Tourism
+- **Specialties**: Offshore Connectivity, Hurricane-Resistant Networks, Energy Industry Solutions
+
+---
+
+## M
+
+### 🦞 [Maine](maine.md)
+**Maritime, tourism, and forest products connectivity for Portland, Bangor, and statewide.**
+- **Major Cities**: Portland, Bangor, Lewiston-Auburn, Augusta
+- **Key Industries**: Maritime, Tourism, Forest Products, Technology, Agriculture
+- **Specialties**: Coastal Connectivity, Maritime Communications, Seasonal Tourism Networks
 - **Major Cities**: Honolulu, Hilo, Kailua-Kona, Pearl City
 - **Key Industries**: Tourism, Military, Agriculture, Healthcare
 - **Specialties**: Inter-Island Connectivity, Pacific Hub Networks, Tourism Infrastructure
