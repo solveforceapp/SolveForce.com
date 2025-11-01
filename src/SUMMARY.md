@@ -4,7 +4,8 @@
 [🏠 SolveForce Home](./index.md)
 [🏗️ Site Architecture](./architecture.md)
 [📋 Complete Site Directory](./sitemap.md)
-[🌐 Fiber Internet Availability](./fiber-availability.md)
+[🌐 Fiber Internet Availability](./fiber-availability.md)     
+[�� Knowledge Hub](./knowledge-hub.md)
 
 ---
 
@@ -44,7 +45,7 @@
 - [Enterprise](./industries/enterprise.md)
 - [Education](./industries/education.md)
 - [Smart Cities](./industries/smart-cities.md)
-- [Energy & Utilities](./industries/energy-utilities.md)
+- [Energy & Utilities](./industries/energy-utilities.md)      
 - [Retail](./industries/retail.md)
 - [Logistics](./industries/logistics.md)
 - [Hospitality](./industries/hospitality.md)
@@ -55,18 +56,18 @@
 
 # V. 🛠️ Services
 
-- [Telecommunications](./services/telecommunications.md)
+- [Telecommunications](./services/telecommunications.md)      
   - [Voice Services](./services/voice-services.md)
   - [Data Services](./services/data-services.md)
   - [Cloud Services](./services/cloud-services.md)
 - [IT Solutions](./services/it-solutions.md)
   - [Network Infrastructure](./services/network-infrastructure.md)
   - [Cybersecurity](./services/cybersecurity.md)
-  - [Managed Services](./services/managed-services.md)
-- [Business Solutions](./services/business-solutions.md)
+  - [Managed Services](./services/managed-services.md)        
+- [Business Solutions](./services/business-solutions.md)      
   - [UCaaS](./services/ucaas.md)
   - [Contact Center](./services/contact-center.md)
-  - [Collaboration Tools](./services/collaboration-tools.md)
+  - [Collaboration Tools](./services/collaboration-tools.md)  
 
 ---
 
@@ -94,7 +95,7 @@
 
 # VIII. 🔗 Integration
 
-- [Third-Party Integrations](./integration/third-party.md)
+- [Third-Party Integrations](./integration/third-party.md)    
 - [Webhooks](./integration/webhooks.md)
 - [Single Sign-On](./integration/sso.md)
 - [API Keys](./integration/api-keys.md)
@@ -105,7 +106,7 @@
 
 - [Common Issues](./troubleshooting/common-issues.md)
 - [Network Diagnostics](./troubleshooting/network-diagnostics.md)
-- [Service Status](./troubleshooting/service-status.md)
+- [Service Status](./troubleshooting/service-status.md)       
 - [FAQ](./troubleshooting/faq.md)
 
 ---
@@ -128,26 +129,26 @@
 
 ---
 
-# XII. 💻 Technology Services
+# XII. �� Technology Services
 
 - [Technology Overview](./technology/index.md)
 - [Connectivity & Telecom](./technology/connectivity/index.md)
   - [Fiber Internet (DIA)](./technology/connectivity/fiber-internet.md)
   - [Ethernet Services](./technology/connectivity/ethernet-services.md)
-  - [SIP Trunking](./technology/connectivity/sip-trunking.md)
-  - [SD-WAN Solutions](./technology/connectivity/sdwan.md)
-  - [MPLS Networks](./technology/connectivity/mpls.md)
+  - [SIP Trunking](./technology/connectivity/sip-trunking.md) 
+  - [SD-WAN Solutions](./technology/connectivity/sdwan.md)    
+  - [MPLS Networks](./technology/connectivity/mpls.md)        
   - [Wavelength Services](./technology/connectivity/wavelength.md)
   - [Business Internet](./technology/connectivity/business-internet.md)
-- [Networks & Data Centers](./technology/networks/index.md)
-- [Cloud & Data Services](./technology/cloud/index.md)
-- [Security & Compliance](./technology/security/index.md)
+- [Networks & Data Centers](./technology/networks/index.md)   
+- [Cloud & Data Services](./technology/cloud/index.md)        
+- [Security & Compliance](./technology/security/index.md)     
 - [Collaboration & Communication](./technology/collaboration/index.md)
-- [Devices & Monitoring](./technology/devices/index.md)
+- [Devices & Monitoring](./technology/devices/index.md)       
 - [AI, IoT & Emerging](./technology/ai-iot/index.md)
-- [Managed IT & FinOps/TEM](./technology/managed-it/index.md)
+- [Managed IT & FinOps/TEM](./technology/managed-it/index.md) 
 - [Field & Physical](./technology/field/index.md)
-- [Operations & Monitoring](./technology/operations/index.md)
+- [Operations & Monitoring](./technology/operations/index.md) 
 
 ---
 
@@ -207,7 +208,15 @@
 
 ---
 
-# XIV. 📚 Axionomic Codex v5.18
+# XIV. 🧠 Knowledge Center
+
+- [🤝 Unified Intelligence](./knowledge/unified-intelligence.md)
+- [🗣️ Primacy of Language](./knowledge/primacy-of-language.md)
+- [💻 Language of Code](./knowledge/language-of-code.md)
+
+---
+
+# XV. 📚 Axionomic Codex v5.18
 
 - [Codex Overview](./codex/index.md)
 - [Canonical Litany](./codex/canonical-litany.md)
@@ -222,7 +231,7 @@
 
 ---
 
-# XV. 📋 Appendix
+# XVI. 📋 Appendix
 
 - [Glossary](./appendix/glossary.md)
 - [License](./appendix/license.md)
