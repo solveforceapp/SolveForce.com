@@ -1,6 +1,6 @@
 # Summary
 
-[Introduction](./introduction.md)
+[**Introduction**](./introduction.md)
 [🏠 SolveForce Home](./index.md)
 [🏗️ Site Architecture](./architecture.md)
 [📋 Complete Site Directory](./sitemap.md)
@@ -8,7 +8,7 @@
 
 ---
 
-# I. 🧩 The Five Pillars
+# I. 🧩 Core Solutions
 
 - [🌐 Connectivity](./pillars/connectivity.md)
 - [📞 Phone & Voice](./pillars/phone.md)
@@ -19,7 +19,139 @@
 
 ---
 
-# II. 🇺🇸 Coverage Areas
+# II. 🚀 Getting Started
+
+- [Quick Start](./getting-started/quick-start.md)
+- [Installation](./getting-started/installation.md)
+- [Configuration](./getting-started/configuration.md)
+
+---
+
+# III. 📞 Service Providers
+
+- [Provider Directory](./providers/index.md)
+- [2talk](./providers/2talk.md)
+- [8×8](./providers/8x8.md)
+
+---
+
+# IV. 🏭 Industries
+
+- [Industry Overview](./industries/index.md)
+- [Healthcare](./industries/healthcare.md)
+- [Finance](./industries/finance.md)
+- [Government](./industries/government.md)
+- [Enterprise](./industries/enterprise.md)
+- [Education](./industries/education.md)
+- [Smart Cities](./industries/smart-cities.md)
+- [Energy & Utilities](./industries/energy-utilities.md)
+- [Retail](./industries/retail.md)
+- [Logistics](./industries/logistics.md)
+- [Hospitality](./industries/hospitality.md)
+- [Media](./industries/media.md)
+- [Agriculture](./industries/agriculture.md)
+
+---
+
+# V. 🛠️ Services
+
+- [Telecommunications](./services/telecommunications.md)
+  - [Voice Services](./services/voice-services.md)
+  - [Data Services](./services/data-services.md)
+  - [Cloud Services](./services/cloud-services.md)
+- [IT Solutions](./services/it-solutions.md)
+  - [Network Infrastructure](./services/network-infrastructure.md)
+  - [Cybersecurity](./services/cybersecurity.md)
+  - [Managed Services](./services/managed-services.md)
+- [Business Solutions](./services/business-solutions.md)
+  - [UCaaS](./services/ucaas.md)
+  - [Contact Center](./services/contact-center.md)
+  - [Collaboration Tools](./services/collaboration-tools.md)
+
+---
+
+# VI. 📖 User Guide
+
+- [Account Management](./guide/account-management.md)
+- [Service Portal](./guide/service-portal.md)
+- [Support & Tickets](./guide/support-tickets.md)
+- [Billing & Payments](./guide/billing-payments.md)
+
+---
+
+# VII. 🔌 API Reference
+
+- [API Overview](./api/overview.md)
+- [Authentication](./api/authentication.md)
+- [Endpoints](./api/endpoints.md)
+  - [Services API](./api/services.md)
+  - [Billing API](./api/billing.md)
+  - [Support API](./api/support.md)
+- [SDKs](./api/sdks.md)
+- [Rate Limits](./api/rate-limits.md)
+
+---
+
+# VIII. 🔗 Integration
+
+- [Third-Party Integrations](./integration/third-party.md)
+- [Webhooks](./integration/webhooks.md)
+- [Single Sign-On](./integration/sso.md)
+- [API Keys](./integration/api-keys.md)
+
+---
+
+# IX. 🛠️ Troubleshooting
+
+- [Common Issues](./troubleshooting/common-issues.md)
+- [Network Diagnostics](./troubleshooting/network-diagnostics.md)
+- [Service Status](./troubleshooting/service-status.md)
+- [FAQ](./troubleshooting/faq.md)
+
+---
+
+# X. 📚 Resources
+
+- [Case Studies](./resources/case-studies.md)
+- [White Papers](./resources/white-papers.md)
+- [Compliance & Security](./resources/compliance.md)
+- [SLAs](./resources/slas.md)
+
+---
+
+# XI. 👨‍💻 Development
+
+- [Contributing](./development/contributing.md)
+- [Code Standards](./development/code-standards.md)
+- [Testing](./development/testing.md)
+- [Deployment](./development/deployment.md)
+
+---
+
+# XII. 💻 Technology Services
+
+- [Technology Overview](./technology/index.md)
+- [Connectivity & Telecom](./technology/connectivity/index.md)
+  - [Fiber Internet (DIA)](./technology/connectivity/fiber-internet.md)
+  - [Ethernet Services](./technology/connectivity/ethernet-services.md)
+  - [SIP Trunking](./technology/connectivity/sip-trunking.md)
+  - [SD-WAN Solutions](./technology/connectivity/sdwan.md)
+  - [MPLS Networks](./technology/connectivity/mpls.md)
+  - [Wavelength Services](./technology/connectivity/wavelength.md)
+  - [Business Internet](./technology/connectivity/business-internet.md)
+- [Networks & Data Centers](./technology/networks/index.md)
+- [Cloud & Data Services](./technology/cloud/index.md)
+- [Security & Compliance](./technology/security/index.md)
+- [Collaboration & Communication](./technology/collaboration/index.md)
+- [Devices & Monitoring](./technology/devices/index.md)
+- [AI, IoT & Emerging](./technology/ai-iot/index.md)
+- [Managed IT & FinOps/TEM](./technology/managed-it/index.md)
+- [Field & Physical](./technology/field/index.md)
+- [Operations & Monitoring](./technology/operations/index.md)
+
+---
+
+# XIII. 🇺🇸 Coverage Areas
 
 - [🗺️ All 50 States](./states/index.md)
 - [🏛️ Alabama](./states/alabama.md)
@@ -75,147 +207,22 @@
 
 ---
 
-# III. 📚 Axionomic Codex v5.18
+# XIV. 📚 Axionomic Codex v5.18
 
-- [🏠 Codex Overview](./codex/index.md)
-- [📖 Canonical Litany](./codex/canonical-litany.md)
-- [📝 Terminomics](./codex/terminomics.md)
-- [🧠 Neuronomics](./codex/neuronomics.md)
-- [🛡️ Hoplonomics](./codex/hoplonomics.md)
-- [🌀 Decoheronomics](./codex/decoheronomics.md)
-- [🧬 Neuromorphinomics](./codex/neuromorphinomics.md)
-- [🌡️ Thermodynomics](./codex/thermodynomics.md)
-- [🛸 Xenonomics](./codex/xenonomics.md)
-- [⚙️ Solver Templates](./codex/solver-templates.md)
-
----
-
-# IV. 🚀 Getting Started
-
-- [Quick Start](./getting-started/quick-start.md)
-- [Installation](./getting-started/installation.md)
-- [Configuration](./getting-started/configuration.md)
+- [Codex Overview](./codex/index.md)
+- [Canonical Litany](./codex/canonical-litany.md)
+- [Terminomics](./codex/terminomics.md)
+- [Neuronomics](./codex/neuronomics.md)
+- [Hoplonomics](./codex/hoplonomics.md)
+- [Decoheronomics](./codex/decoheronomics.md)
+- [Neuromorphinomics](./codex/neuromorphinomics.md)
+- [Thermodynomics](./codex/thermodynomics.md)
+- [Xenonomics](./codex/xenonomics.md)
+- [Solver Templates](./codex/solver-templates.md)
 
 ---
 
-# V. 📞 Service Providers
-
-- [Provider Directory](./providers/index.md)
-- [2talk](./providers/2talk.md)
-- [8×8](./providers/8x8.md)
-
----
-
-# VI. 🏭 Industries
-
-- [Industry Overview](./industries/index.md)
-- [🏥 Healthcare](./industries/healthcare.md)
-- [🏦 Finance](./industries/finance.md)
-- [🏛️ Government](./industries/government.md)
-- [🏢 Enterprise](./industries/enterprise.md)
-- [🎓 Education](./industries/education.md)
-- [🏙️ Smart Cities](./industries/smart-cities.md)
-- [⚡ Energy & Utilities](./industries/energy-utilities.md)
-- [🛍️ Retail](./industries/retail.md)
-- [🚛 Logistics](./industries/logistics.md)
-- [🏨 Hospitality](./industries/hospitality.md)
-- [🎬 Media](./industries/media.md)
-- [🌾 Agriculture](./industries/agriculture.md)
-
----
-
-# VII. 🛠️ Services
-
-- [Telecommunications](./services/telecommunications.md)
-  - [Voice Services](./services/voice-services.md)
-  - [Data Services](./services/data-services.md)
-  - [Cloud Services](./services/cloud-services.md)
-- [IT Solutions](./services/it-solutions.md)
-  - [Network Infrastructure](./services/network-infrastructure.md)
-  - [Cybersecurity](./services/cybersecurity.md)
-  - [Managed Services](./services/managed-services.md)
-- [Business Solutions](./services/business-solutions.md)
-  - [UCaaS](./services/ucaas.md)
-  - [Contact Center](./services/contact-center.md)
-  - [Collaboration Tools](./services/collaboration-tools.md)
-
----
-
-# VIII. 📖 User Guide
-
-- [Account Management](./guide/account-management.md)
-- [Service Portal](./guide/service-portal.md)
-- [Support & Tickets](./guide/support-tickets.md)
-- [Billing & Payments](./guide/billing-payments.md)
-
----
-
-# IX. 🔌 API Reference
-
-- [API Overview](./api/overview.md)
-- [Authentication](./api/authentication.md)
-- [Endpoints](./api/endpoints.md)
-  - [Services API](./api/services.md)
-  - [Billing API](./api/billing.md)
-  - [Support API](./api/support.md)
-- [SDKs](./api/sdks.md)
-- [Rate Limits](./api/rate-limits.md)
-
----
-
-# X. 🔗 Integration
-
-- [Third-Party Integrations](./integration/third-party.md)
-- [Webhooks](./integration/webhooks.md)
-- [Single Sign-On](./integration/sso.md)
-- [API Keys](./integration/api-keys.md)
-
----
-
-# XI. 🛠️ Troubleshooting
-
-- [Common Issues](./troubleshooting/common-issues.md)
-- [Network Diagnostics](./troubleshooting/network-diagnostics.md)
-- [Service Status](./troubleshooting/service-status.md)
-- [FAQ](./troubleshooting/faq.md)
-
----
-
-# XII. 📚 Resources
-
-- [Case Studies](./resources/case-studies.md)
-- [White Papers](./resources/white-papers.md)
-- [Compliance & Security](./resources/compliance.md)
-- [SLAs](./resources/slas.md)
-
----
-
-# XIII. 👨‍💻 Development
-
-- [Contributing](./development/contributing.md)
-- [Code Standards](./development/code-standards.md)
-- [Testing](./development/testing.md)
-- [Deployment](./development/deployment.md)
-
----
-
-# XV. 💻 Technology Services
-
-- [Technology Overview](./technology/index.md)
-- [I. Connectivity & Telecom](./technology/connectivity/index.md)
-- [II. Networks & Data Centers](./technology/networks/index.md)
-- [III. Cloud & Data Services](./technology/cloud/index.md)
-- [IV. Security & Compliance](./technology/security/index.md)
-- [V. Collaboration & Communication](./technology/collaboration/index.md)
-- [VI. Devices & Monitoring](./technology/devices/index.md)
-- [VII. AI, IoT & Emerging](./technology/ai-iot/index.md)
-- [VIII. Managed IT & FinOps/TEM](./technology/managed-it/index.md)
-- [IX. Field & Physical](./technology/field/index.md)
-- [X. Operations & Monitoring](./technology/operations/index.md)
-
----
-
-# XVI. 📋 Appendix
+# XV. 📋 Appendix
 
 - [Glossary](./appendix/glossary.md)
 - [License](./appendix/license.md)
