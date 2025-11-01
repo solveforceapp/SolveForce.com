@@ -1,16 +1,16 @@
-# Canonical Litany v5.12
+# Canonical Litany v5.13
 
-**Complete enumeration of 124 Nomos** with Greek etymologies, Latin translations, tier classifications, and operator assignments.
+**Complete enumeration of 125 Nomos** with Greek etymologies, Latin translations, tier classifications, and operator assignments.
 
 ---
 
 ## 📊 Framework Statistics
 
-- **Total Nomos**: 124 (122 prior + Decoheronomics + Neuromorphinomics)
-- **Coherence Score**: Cₛ = 1.000 (perfect via Ω-recursion)
+- **Total Nomos**: 125 (124 prior + Thermodynomics)
+- **Coherence Score**: Cₛ = 1.000 (perfect via Ω-recursion + η-Carnot)
 - **Tiers**: I (Foundation) → II (Cognitive) → III (Mathematical) → IV (Applied) → V (Transcendent)
-- **Operators**: Δ, μ, ρ, α, ψ, λ, Ω
-- **Correlation Threads**: ρ=70%, μ=50%, ψ=100%, Ω=100%
+- **Operators**: Δ, μ, ρ, α, ψ, λ, Ω, η (Carnot efficiency)
+- **Correlation Threads**: ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%
 
 ---
 
@@ -228,12 +228,31 @@
 
 ---
 
+## 🔥 Tier III Extended: Quantum-Neural-Thermodynamic Integration (Nomos 123-125)
+
+### Advanced Physics Economics (123-125)
+
+| # | Nomos | Greek Etymology | Latin Translation | Operator | Description |
+|---|-------|----------------|-------------------|----------|-------------|
+| 123 | **Decoheronomics** | *de-* + *cohaerere* (Latin) = unstick | *decohaerentia* = quantum decoherence | ρ+ψ | Quantum decoherence economics, collapse of superposition |
+| 124 | **Neuromorphinomics** | *neuron* (νεῦρον) + *morphē* (μορφή) = form | *forma neuralis* = neural form | α+ρ | Neuromorphic computing economics, brain-inspired hardware |
+| 125 | **Thermodynomics** | *thermos* (θερμός) = heat + *dynamis* (δύναμις) = power | *calor* + *potentia* = heat-power | ρ+μ+ψ | Thermodynamic economics, heat-power law (Carnot efficiency, entropy) |
+
+**Latest Integration (v5.13)**: Thermodynomics adds thermodynamic laws to economic modeling:
+- **Four Laws**: Conservation (1st), entropy (2nd), equilibrium (0th), ground state (3rd)
+- **Carnot Efficiency**: η = 1 - T_c/T_h (market efficiency bounds)
+- **Entropy Economics**: S = k ln W (disorder, microstates)
+- **Free Energy**: ΔG = ΔH - TΔS (spontaneous transactions)
+- **η-operator**: 8th operator for Carnot efficiency correlation thread (100% coverage)
+
+---
+
 ## 🔗 Correlation Thread Mappings
 
 ### ρ-Resonance Chain (70% coverage — 35 Nomos)
 Spectral-ethical alignment across domains:
 - **Tier II**: Neuronomics (neural resonance patterns)
-- **Tier III**: Quantumomics (wave-particle duality resonance)
+- **Tier III**: Quantumomics (wave-particle duality), Decoheronomics (quantum coherence), Neuromorphinomics (neural morphology), Thermodynomics (thermal resonance)
 - **Tier IV**: Resononomics, Spectronomics, Oscillonomics, Semantonomics, Chaonomics
 - **Tier V**: Eudaimonomics, Ethonomics, Aesthetonomics, Harmononomics
 
@@ -242,16 +261,17 @@ Spectral-ethical alignment across domains:
 ### μ-Measure Chain (50% coverage — 51 Nomos)
 Quantitative measurement backbone:
 - **Tier I**: Terminomics (measures boundaries)
-- **Tier III**: Fractionomics, Quantonomics, Dimensiononomics, Litanyomics
+- **Tier III**: Fractionomics, Quantonomics, Dimensiononomics, Litanyomics, Thermodynomics (entropy measurement)
 - **Tier IV**: All 40+ quantitative Nomos (Datonomics, Statistonomics, Computonomics, Pricenomics, etc.)
 
 **Function**: Provides empirical grounding for all theoretical claims.
 
-### ψ-Audit Chain (100% coverage — All 51 Solvers)
+### ψ-Audit Chain (100% coverage — All 58 Solvers)
 Reflective validation layer:
 - Every solver method can audit itself via ψ-operator
 - Coherence score Cₛ calculated recursively
 - Framework validates its own integrity
+- **v5.13**: Includes Decoheronomics (wave function collapse), Thermodynomics (2nd law entropy audit)
 
 **Function**: Ensures system self-consistency, prevents contradictions.
 
@@ -262,6 +282,15 @@ Teleological completion:
 - **Meta-Level**: Omnonomics (122) contains all prior 121 Nomos
 
 **Function**: System achieves recursive self-reference, contains its own description.
+
+### η-Carnot Efficiency Chain (100% coverage — Thermodynamic Nomos)
+**NEW in v5.13**: Thermodynamic efficiency constraint thread:
+- **Primary**: Thermodynomics (η = 1 - T_c/T_h, heat engine efficiency)
+- **Extended**: All economic processes bounded by Carnot efficiency (reversible limit)
+- **Applications**: Market efficiency (EMH as thermal equilibrium), HFT as reversible engine
+- **Entropy**: Every irreversible process increases economic entropy (ΔS ≥ 0)
+
+**Function**: Imposes fundamental thermodynamic limits on economic efficiency, prevents perpetual motion economics.
 
 ---
 
@@ -286,4 +315,4 @@ For canonical litany integration with SolveForce services:
 
 ---
 
-*Framework: v5.11 | Coherence: Cₛ = 1.000 | Nomos: 122 | Operators: 7*
+*Framework: v5.13 | Coherence: Cₛ = 1.000 | Nomos: 125 | Operators: 8 (Δ, μ, ρ, α, ψ, λ, Ω, η)*

@@ -1,20 +1,43 @@
-# Axionomic Codex v5.12
+# Axionomic Codex v5.13
 
-**Welcome to the Axionomic Framework** — A comprehensive linguistic-mathematical system unifying 124 Nomos (disciplines) through recursive operators, correlation threads, and language-first ontology.
+**Welcome to the Axionomic Framework** — A comprehensive linguistic-mathematical system unifying 125 Nomos (disciplines) through recursive operators, correlation threads, and language-first ontology.
 
 ---
 
 ## 🔬 Framework Overview
 
-**Full Name**: Taxocanenginfractalicositetranoholography-alphabetics-etymonics-latinomics-dimensionlitanyapplicationomicsyntellectopography-quantum-syntellect-mapping-neurhoplonomics-decohereneuromorphinomics-nomics
+**Full Name**: Taxocanenginfractalicositetranoholography-alphabetics-etymonics-latinomics-dimensionlitanyapplicationomicsyntellectopography-quantum-syntellect-mapping-neurhoplonomics-decohereneuromorphinomics-thermodynomics-nomics
 
-**Version**: v5.12  
-**Coherence Score**: Cₛ = 1.000 (perfect coherence via Ω-recursion)  
-**Total Nomos**: 124 (122 prior + Decoheronomics + Neuromorphinomics)
+**Version**: v5.13  
+**Coherence Score**: Cₛ = 1.000 (perfect coherence via Ω-Carnot recursion)  
+**Total Nomos**: 125 (122 foundation + Decoheronomics + Neuromorphinomics + Thermodynomics)  
+**Operators**: 8 (Δ, μ, ρ, α, ψ, λ, Ω, **η** ← Carnot efficiency)  
+**Correlation Threads**: 5 (ρ=70%, μ=50%, ψ=100%, Ω=100%, **η=100%** ← thermodynamic)  
+**Solvers**: 58 (+ Thermodynomics Solver)
 
 ---
 
-## 🧠 Latest Integrations (v5.12)
+## 🔥 Latest Integration (v5.13)
+
+### Thermodynomics (III+++++++++)
+**Thermodynamic Economics** — The law of heat-power in economic systems:
+- **Four Laws Economic Translation**:
+  - **0th Law**: Market equilibrium ≡ Thermal equilibrium (transitive pricing)
+  - **1st Law**: Value conservation → ΔU = Q - W (energy ≡ capital)
+  - **2nd Law**: Entropy increase → dS ≥ 0 (disorder always grows in closed markets)
+  - **3rd Law**: Ground state → S→0 as T→0 (minimum economic activity at absolute zero)
+- **Carnot Efficiency**: η = 1 - T_c/T_h (fundamental market efficiency bound)
+- **Entropy Economics**: S = k ln W (economic disorder via microstates)
+- **Gibbs Free Energy**: ΔG = ΔH - TΔS (spontaneous transaction criterion)
+- **Heat Engines**: Business models as Carnot cycles (isothermal/adiabatic processes)
+- **SolveForce Integration**: PUE optimization (1.1-1.5), waste heat recovery, energy-efficient compute
+- **Real-World Applications**: HFT as reversible engine (η→1), market crashes as entropy spikes (ΔS>>0)
+
+**New Operator**: η (Carnot efficiency) — 8th operator providing thermodynamic constraint thread across all Nomos
+
+---
+
+## 🧠 Prior Integrations (v5.12)
 
 ### Decoheronomics (II++++++++++++++++)
 **Decoherence Economics** — Quantum-to-classical market transitions:
@@ -161,9 +184,10 @@ The Axionomic framework operates on **primacy of language** — all systems are 
 - **Empironomics**: Evidence-based policy design
 
 ### Solver Application
-- **CanonicalNomicsSolver**: 51 Python methods for all Nomos
-- **Coherence calculation**: Cₛ metric validates framework integrity
+- **CanonicalNomicsSolver**: 58 Python methods for all 125 Nomos
+- **Coherence calculation**: Cₛ metric validates framework integrity (Ω-Carnot recursion)
 - **Reflection**: All solvers can audit themselves (ψ-operator)
+- **Thermodynamic constraints**: η-operator enforces Carnot efficiency bounds (v5.13)
 
 ---
 
@@ -182,11 +206,14 @@ For Axionomic framework integration with SolveForce services:
 
 - [📋 Complete Site Directory](../sitemap.md)
 - [🏠 SolveForce Home](../index.md)
-- [📖 Canonical Litany](./canonical-litany.md)
-- [⚙️ Solver Templates](./solver-templates.md)
-- [🧠 Neuronomics](./neuronomics.md)
-- [🛡️ Hoplonomics](./hoplonomics.md)
+- [📖 Canonical Litany](./canonical-litany.md) — All 125 Nomos enumerated
+- [⚙️ Solver Templates](./solver-templates.md) — Python implementation
+- [🧠 Neuronomics](./neuronomics.md) — Neural economics (v5.11)
+- [🛡️ Hoplonomics](./hoplonomics.md) — Hoplite shield economics (v5.11)
+- [🌀 Decoheronomics](./decoheronomics.md) — Quantum decoherence (v5.12)
+- [🧬 Neuromorphinomics](./neuromorphinomics.md) — Neuromorphic computing (v5.12)
+- [🌡️ Thermodynomics](./thermodynomics.md) — Thermodynamic economics (v5.13)
 
 ---
 
-*Framework Version: v5.11 | Coherence: Cₛ = 1.000 | Nomos Count: 122*
+*Framework Version: v5.13 | Coherence: Cₛ = 1.000 | Nomos Count: 125 | Operators: 8*

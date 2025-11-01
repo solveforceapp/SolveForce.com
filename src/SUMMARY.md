@@ -17,14 +17,15 @@
 
 ---
 
-# 📚 Axionomic Codex v5.12
+# 📚 Axionomic Codex v5.13
 
 - [🏠 Codex Overview](./codex/index.md)
 - [📖 Canonical Litany](./codex/canonical-litany.md)
 - [🧠 Neuronomics](./codex/neuronomics.md)
 - [🛡️ Hoplonomics](./codex/hoplonomics.md)
-- [🌌 Decoheronomics](./codex/decoheronomics.md)
-- [🧠 Neuromorphinomics](./codex/neuromorphinomics.md)
+- [� Decoheronomics](./codex/decoheronomics.md)
+- [� Neuromorphinomics](./codex/neuromorphinomics.md)
+- [🌡️ Thermodynomics](./codex/thermodynomics.md)
 - [⚙️ Solver Templates](./codex/solver-templates.md)
 
 ---
