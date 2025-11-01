@@ -232,9 +232,14 @@ Alabama's economy is anchored by automotive manufacturing, aerospace, steel prod
 
 ### 📧 Contact Our Alabama Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: alabama@solveforce.com
-- **Local Support**: Birmingham, Montgomery, Mobile, Huntsville offices
+- **Local NPA-NXX Coverage**: 
+  - Birmingham Metro: 205-xxx, 659-xxx
+  - Montgomery: 334-xxx
+  - Mobile: 251-xxx
+  - Huntsville: 256-xxx
+  - Tuscaloosa: 205-xxx
 - **Emergency Support**: 24/7/365 technical assistance
 
 ### 🌐 Statewide Coverage

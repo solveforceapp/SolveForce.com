@@ -220,9 +220,12 @@ Delaware's economy is driven by financial services, chemical manufacturing, agri
 
 ### 📧 Contact Our Delaware Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: delaware@solveforce.com
-- **Local Support**: Wilmington, Dover offices
+- **Local NPA-NXX Coverage**:
+  - Wilmington: 302-xxx
+  - Dover: 302-xxx
+  - Newark: 302-xxx
 - **Specialized Teams**: Financial services, chemical manufacturing, agriculture
 
 ### 🌐 Statewide Coverage

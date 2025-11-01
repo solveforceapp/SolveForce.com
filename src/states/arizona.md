@@ -233,9 +233,14 @@ Arizona's economy thrives on technology, healthcare, aerospace, mining, and tour
 
 ### 📧 Contact Our Arizona Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: arizona@solveforce.com
-- **Local Offices**: Phoenix, Tucson, Flagstaff
+- **Local NPA-NXX Coverage**:
+  - Phoenix Metro: 602-xxx, 623-xxx, 480-xxx
+  - Tucson: 520-xxx
+  - Flagstaff: 928-xxx
+  - Mesa/Tempe: 480-xxx
+  - Scottsdale: 480-xxx
 - **Specialized Support**: Mining, aerospace, healthcare, data center teams
 
 ### 🌐 Statewide Coverage

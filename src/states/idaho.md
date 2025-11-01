@@ -239,9 +239,14 @@ Idaho's economy is driven by technology, agriculture, mining, forestry, and manu
 
 ### 📧 Contact Our Idaho Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: idaho@solveforce.com
-- **Local Support**: Boise, Coeur d'Alene, Idaho Falls offices
+- **Local NPA-NXX Coverage**:
+  - Boise: 208-xxx, 986-xxx
+  - Coeur d'Alene: 208-xxx
+  - Idaho Falls: 208-xxx
+  - Twin Falls: 208-xxx
+  - Pocatello: 208-xxx
 - **Specialized Teams**: Technology, agriculture, mining, tourism
 
 ### 🌐 Statewide Coverage

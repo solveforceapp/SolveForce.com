@@ -240,9 +240,14 @@ Georgia's economy is powered by technology, logistics, agriculture, film product
 
 ### 📧 Contact Our Georgia Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: georgia@solveforce.com
-- **Local Offices**: Atlanta, Savannah, Augusta, Macon
+- **Local NPA-NXX Coverage**:
+  - Atlanta Metro: 404-xxx, 470-xxx, 678-xxx, 770-xxx
+  - Savannah: 912-xxx
+  - Augusta: 706-xxx, 762-xxx
+  - Macon: 478-xxx
+  - Columbus: 706-xxx, 762-xxx
 - **Specialized Teams**: Technology, logistics, film production, agriculture
 
 ### 🌐 Statewide Coverage

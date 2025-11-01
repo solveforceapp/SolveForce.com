@@ -240,9 +240,14 @@ Illinois's economy is anchored by finance, manufacturing, agriculture, transport
 
 ### 📧 Contact Our Illinois Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: illinois@solveforce.com
-- **Local Offices**: Chicago, Springfield, Rockford, Peoria
+- **Local NPA-NXX Coverage**:
+  - Chicago: 312-xxx, 773-xxx, 872-xxx
+  - Chicago Suburbs: 630-xxx, 331-xxx, 224-xxx, 847-xxx
+  - Springfield: 217-xxx
+  - Rockford: 815-xxx, 779-xxx
+  - Peoria: 309-xxx
 - **Specialized Teams**: Financial services, manufacturing, transportation, agriculture
 
 ### 🌐 Statewide Coverage

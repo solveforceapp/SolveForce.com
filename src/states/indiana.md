@@ -240,9 +240,14 @@ Indiana's economy is powered by manufacturing, agriculture, motorsports, healthc
 
 ### 📧 Contact Our Indiana Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: indiana@solveforce.com
-- **Local Offices**: Indianapolis, Fort Wayne, Evansville, Lafayette
+- **Local NPA-NXX Coverage**:
+  - Indianapolis: 317-xxx, 463-xxx
+  - Fort Wayne: 260-xxx
+  - Evansville: 812-xxx
+  - South Bend: 574-xxx
+  - Lafayette: 765-xxx
 - **Specialized Teams**: Manufacturing, pharmaceutical, motorsports, agriculture
 
 ### 🌐 Statewide Coverage

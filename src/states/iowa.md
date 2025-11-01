@@ -240,9 +240,14 @@ Iowa's economy is driven by agriculture, insurance, renewable energy, and manufa
 
 ### 📧 Contact Our Iowa Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: iowa@solveforce.com
-- **Local Support**: Des Moines, Cedar Rapids, Iowa City offices
+- **Local NPA-NXX Coverage**:
+  - Des Moines: 515-xxx
+  - Cedar Rapids: 319-xxx
+  - Iowa City: 319-xxx
+  - Davenport: 563-xxx
+  - Ames: 515-xxx
 - **Specialized Teams**: Agriculture, insurance, renewable energy, manufacturing
 
 ### 🌐 Statewide Coverage

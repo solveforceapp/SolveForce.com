@@ -240,9 +240,13 @@ Arkansas's economy is driven by agriculture, retail, manufacturing, and transpor
 
 ### 📧 Contact Our Arkansas Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: arkansas@solveforce.com
-- **Local Support**: Little Rock, Fayetteville, Fort Smith offices
+- **Local NPA-NXX Coverage**:
+  - Little Rock: 501-xxx
+  - Fayetteville/Bentonville: 479-xxx
+  - Fort Smith: 479-xxx
+  - Jonesboro: 870-xxx
 - **Specialized Teams**: Retail, agriculture, manufacturing, healthcare
 
 ### 🌐 Statewide Coverage

@@ -240,9 +240,14 @@ Colorado's economy is powered by technology, aerospace, energy, tourism, and can
 
 ### 📧 Contact Our Colorado Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: colorado@solveforce.com
-- **Local Offices**: Denver, Colorado Springs, Boulder, Fort Collins
+- **Local NPA-NXX Coverage**:
+  - Denver Metro: 303-xxx, 720-xxx
+  - Colorado Springs: 719-xxx
+  - Boulder: 303-xxx
+  - Fort Collins: 970-xxx
+  - Pueblo: 719-xxx
 - **Specialized Support**: Aerospace, defense, energy, cannabis industry teams
 
 ### 🌐 Statewide Coverage

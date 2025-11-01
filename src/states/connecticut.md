@@ -234,9 +234,14 @@ Connecticut's economy is anchored by financial services, insurance, aerospace, p
 
 ### 📧 Contact Our Connecticut Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: connecticut@solveforce.com
-- **Local Offices**: Hartford, Stamford, New Haven
+- **Local NPA-NXX Coverage**:
+  - Hartford: 860-xxx, 959-xxx
+  - New Haven: 203-xxx, 475-xxx
+  - Stamford/Greenwich: 203-xxx, 475-xxx
+  - Waterbury: 203-xxx
+  - Norwalk: 203-xxx
 - **Specialized Support**: Financial services, insurance, aerospace, healthcare teams
 
 ### 🌐 Statewide Coverage

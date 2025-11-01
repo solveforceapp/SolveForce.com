@@ -236,9 +236,13 @@ Hawaii's economy is driven by tourism, military operations, agriculture, and tec
 
 ### 📧 Contact Our Hawaii Team
 
-- **Phone**: (888) 765-8301
+- **Toll-Free**: (888) 765-8301
 - **Email**: hawaii@solveforce.com
-- **Local Offices**: Honolulu, Maui, Big Island
+- **Local NPA-NXX Coverage**:
+  - Oahu (Honolulu): 808-xxx
+  - Maui: 808-xxx
+  - Big Island: 808-xxx
+  - Kauai: 808-xxx
 - **Specialized Teams**: Tourism, military, agriculture, research
 
 ### 🌐 Statewide Coverage
