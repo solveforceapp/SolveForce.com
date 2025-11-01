@@ -129,7 +129,45 @@ Additional reference materials.
 
 ---
 
-## 🧬 Advanced Codex Resources
+## � The Five Pillars
+
+SolveForce's comprehensive service framework.
+
+- [🌐 Connectivity](pillars/connectivity.md) - Internet, fiber, wireless, satellite connectivity
+- [📞 Phone & Voice](pillars/phone.md) - VoIP, SIP trunking, unified communications
+- [☁️ Cloud](pillars/cloud.md) - IaaS, PaaS, SaaS, hybrid cloud solutions
+- [🔒 Cybersecurity](pillars/security.md) - Firewalls, SIEM, zero trust, compliance
+- [🤖 SolveForce AI](pillars/ai.md) - ML/AI services, predictive analytics, automation
+- [🖧 Networks & Data Centers](pillars/networks.md) - Enterprise networking infrastructure
+
+---
+
+## 📚 Axionomic Codex v5.13
+
+Comprehensive linguistic-mathematical framework integrating 125 Nomos (economic disciplines).
+
+### Core Framework
+- [🏠 Codex Overview](codex/index.md) - Framework introduction (125 Nomos, 8 operators, Cₛ=1.000)
+- [📖 Canonical Litany](codex/canonical-litany.md) - Complete enumeration of all 125 Nomos
+- [⚙️ Solver Templates](codex/solver-templates.md) - Python implementation (58 solvers)
+
+### Nomos Integration Pages (v5.11-v5.13)
+- [🧠 Neuronomics](codex/neuronomics.md) - Neural economics (v5.11, Nomos 3)
+- [🛡️ Hoplonomics](codex/hoplonomics.md) - Hoplite shield economics (v5.11, Nomos 4)
+- [🌀 Decoheronomics](codex/decoheronomics.md) - Quantum decoherence economics (v5.12, Nomos 123)
+- [🧬 Neuromorphinomics](codex/neuromorphinomics.md) - Neuromorphic computing economics (v5.12, Nomos 124)
+- [🌡️ Thermodynomics](codex/thermodynomics.md) - Thermodynamic economics (v5.13, Nomos 125)
+
+**Framework Statistics**:
+- **Total Nomos**: 125
+- **Operators**: 8 (Δ, μ, ρ, α, ψ, λ, Ω, η)
+- **Correlation Threads**: 5 (ρ=70%, μ=50%, ψ=100%, Ω=100%, η=100%)
+- **Coherence**: Cₛ = 1.000 (Ω-Carnot recursion)
+- **Content**: ~52,850 words across 8 codex pages
+
+---
+
+## �🧬 Advanced Codex Resources
 
 Technical frameworks and architecture documentation.
 
@@ -251,10 +289,11 @@ SOLVEFORCE.COM/
 └── book/                  # Generated output (gitignored)
 ```
 
-**Total Pages**: 65+ documentation pages
+**Total Pages**: 73+ documentation pages (65 base + 8 Axionomic Codex)
 
 ---
 
 **Last Updated**: October 31, 2025  
-**Version**: 1.0  
-**Build System**: mdbook (Rust-based static site generator)
+**Version**: v5.13 (Axionomic Codex)  
+**Build System**: mdbook (Rust-based static site generator)  
+**Framework**: 125 Nomos, 8 operators, Cₛ=1.000
