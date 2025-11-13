@@ -75,6 +75,14 @@
 
 ## 📝 Foundation Integration
 
+### Etymonomics (I+++++++++++++)
+**Root-Origin Economics** — Valuation of linguistic roots powering SolveForce narratives:
+- Etymonic equity (Eₑ): Baseline value derived from historical usage and cultural persistence
+- Morphological yield (Mᵧ): Productivity of derivative term generation per root
+- Semantic fidelity (S𝒻): Alignment score ensuring derived terms preserve original intent
+- Lattice integration (Lᵢ): Cross-codex linkage strength across SolveForce knowledge pillars
+- **Equation**: Vₑ = Eₑ × (Mᵧ + S𝒻 + Lᵢ) governing root portfolio prioritization
+
 ### Terminomics (II+++++++++++++)
 **Lexical Economics** — Terms as economic units with semantic value:
 - Etymonic velocity (E_v): Rate of root meaning propagation

@@ -220,6 +220,7 @@
 
 - [Codex Overview](./codex/index.md)
 - [Canonical Litany](./codex/canonical-litany.md)
+- [Etymonomics](./codex/etymonomics.md)
 - [Terminomics](./codex/terminomics.md)
 - [Neuronomics](./codex/neuronomics.md)
 - [Hoplonomics](./codex/hoplonomics.md)
